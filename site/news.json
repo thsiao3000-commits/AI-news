@@ -1,6 +1,177 @@
 {
- "updated": "2026-12-29T17:55+08:00",
+ "updated": "2026-12-30T07:24+08:00",
  "items": [
+  {
+   "id": "20261230-nvidia-close-14011",
+   "date": "2026-12-30",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 週二跌 1.23% 收 140.11 美元，費半下跌近 2%",
+    "en": "Nvidia falls 1.23% to $140.11 on Tuesday as chip index drops nearly 2%"
+   },
+   "summary": {
+    "zh": "美股 12 月 29 日連兩天收低，Nvidia 收在 140.11 美元，費城半導體指數跌 1.94%，美光跌 4.54%。10 年期美債殖利率升到 5.06%，加上晶片出口法案即將生效、Google 證實 Gemini 程式碼遭竊，都影響科技股氣氛。",
+    "en": "US stocks fell for a second day on December 29. Nvidia closed at $140.11, the Philadelphia Semiconductor Index lost 1.94% and Micron dropped 4.54%. A 10-year Treasury yield of 5.06%, the chip export bill about to take effect and Google's confirmation that Gemini code was stolen all weighed on tech shares."
+   },
+   "source": {
+    "zh": "鉅亨網",
+    "en": "Anue cnyes (Taiwan)"
+   },
+   "url": "https://news.cnyes.com/news/id/6708224"
+  },
+  {
+   "id": "20261229-nvidia-customers-alternatives",
+   "date": "2026-12-29",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "路透：Google、AMD 加緊搶市，Nvidia 部分經銷商取消訂單變多",
+    "en": "Reuters: Google and AMD press Nvidia as some distributors see more canceled orders"
+   },
+   "summary": {
+    "zh": "路透引述知情人士，Google 明年在台積電等代工廠的自研晶片產量，將與 Nvidia 大致相當；Meta 也同意租用合資公司 Crux AI 明年大部分的 Google TPU 算力。一名業界主管說，部分 Nvidia 經銷商最近取消的訂單增加，原因包括高層風波、晶片流入中國的調查和融資變緊。Nvidia 先前表示需求仍大於供給，預估下個會計年度營收成長 75%。",
+    "en": "Citing people familiar with the plans, Reuters reports that Google's output of its own AI chips at contract makers such as TSMC should roughly match Nvidia's next year, and that Meta agreed to lease most of joint venture Crux AI's 2027 capacity of Google TPUs. One industry executive said some Nvidia distributors have seen more cancellations, blaming leadership turmoil, scrutiny over chips diverted to China and tighter financing. Nvidia has said demand exceeds supply and expects revenue to grow 75% next fiscal year."
+   },
+   "source": {
+    "zh": "GV Wire（路透）",
+    "en": "GV Wire (Reuters)"
+   },
+   "url": "https://gvwire.com/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+  },
+  {
+   "id": "20261229-lt-ltn-compute-gigawatt",
+   "date": "2026-12-29",
+   "category": "deals",
+   "nvidia": true,
+   "title": {
+    "zh": "印度 L&T 規劃 GW 級 AI 運算中心，Nvidia 入股子公司 14%",
+    "en": "India's L&T plans a gigawatt-scale AI site through a unit 14% backed by Nvidia"
+   },
+   "summary": {
+    "zh": "印度工程集團 L&T 透過子公司 LTN Compute 規劃 GW 級 AI 運算設施，將配合 Nvidia 的 DSX 平台。Nvidia 本月稍早同意投資 21.86 億盧比，取得 LTN Compute 14.04% 股權。該公司已接下 Together AI 的訂單，要在清奈部署最多 1 萬顆 Nvidia B300。GW 級設施的地點和啟用時間都還沒公布。",
+    "en": "Engineering group L&T plans a gigawatt-scale AI computing facility through its subsidiary LTN Compute, aligned with Nvidia's DSX platform. Nvidia agreed earlier this month to invest 2.186 billion rupees for a 14.04% stake in the unit, which already has an order from Together AI for a Chennai site with capacity for 10,000 Nvidia B300 GPUs. The location and timing of the gigawatt-scale facility have not been disclosed."
+   },
+   "source": {
+    "zh": "Inc42",
+    "en": "Inc42"
+   },
+   "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/"
+  },
+  {
+   "id": "20261229-tencent-enflame-2028",
+   "date": "2026-12-29",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 晶片難買，騰訊擬與燧原簽約供貨到 2028 年底",
+    "en": "With Nvidia chips harder to get, Tencent lines up Enflame supply through 2028"
+   },
+   "summary": {
+    "zh": "TrendForce 整理中韓媒體報導，燧原科技的申報文件揭露一份供貨協議草案，要確保對騰訊的 AI 晶片供應到 2028 年底。今年前 11 個月，燧原對騰訊關係企業的銷售已達 21.65 億人民幣，占同類銷售 86%。美國出口管制收緊、Nvidia 減少對中出貨，是騰訊等公司轉向中國晶片的背景。",
+    "en": "TrendForce, compiling Chinese and Korean media reports, says a filing by Chinese chipmaker Enflame reveals a proposed agreement to secure AI chip deliveries to Tencent through the end of 2028. Enflame's sales to a Tencent affiliate reached 2.165 billion yuan in the first 11 months of this year, 86% of its sales in that category. The backdrop is tighter US export controls that have led Nvidia to cut shipments to China."
+   },
+   "source": {
+    "zh": "TrendForce",
+    "en": "TrendForce"
+   },
+   "url": "https://trendforce.com/news/2026/12/29/news-tencent-steps-up-enflame-ai-chip-purchases-eyes-supply-through-2028-as-nvidia-access-narrows"
+  },
+  {
+   "id": "20261229-moore-threads-s6000",
+   "date": "2026-12-29",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "中國摩爾線程發表 S6000 晶片，挑戰 Nvidia 在中國的位置",
+    "en": "China's Moore Threads launches S6000 chip as an alternative to Nvidia"
+   },
+   "summary": {
+    "zh": "摩爾線程稱 S6000 的 AI 算力是前一代的三倍，256 顆組成的系統訓練 Kimi K3.1 Pro 時，比一款未具名的「國際旗艦」多完成 6% 工作量；媒體 ICsmart 認為對手是 Nvidia 的 GB300 NVL72。這些說法沒有獨立測試佐證，產品也還沒有營收。公司執行長張建中曾是 Nvidia 主管，他說美國的 AI 算力是中國的七倍。",
+    "en": "Moore Threads says the S6000 has three times the AI computing power of its predecessor, and that a 256-chip system does 6% more work than an unnamed “international flagship” when training Kimi K3.1 Pro. ICsmart believes the rival is Nvidia's GB300 NVL72. No independent test backs the claims, and the new products have no sales yet. CEO Zhang Jianzhong, a former Nvidia executive, said the US leads China 7 to 1 in AI computing power."
+   },
+   "source": {
+    "zh": "The Next Web",
+    "en": "The Next Web"
+   },
+   "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap"
+  },
+  {
+   "id": "20261229-google-gemini-code-theft",
+   "date": "2026-12-29",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "Google 證實駭客偷走兩款 Gemini 4 模型的程式碼",
+    "en": "Google says an attacker stole code from two Gemini 4 models"
+   },
+   "summary": {
+    "zh": "Google 向美國證管會申報，駭客在聖誕假期利用一組員工憑證的漏洞進入測試環境，複製了 Gemini 4 Hydrogen 和 Carbon 的程式碼。公司說沒有發現客戶、使用者或訓練資料外洩，營運正常，並已與執法單位合作。Google 沒有說明模型權重是否也被拿走。",
+    "en": "Google told the SEC that an attacker got into a testing environment over the Christmas holiday through a vulnerability involving an employee credential and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. It says it found no sign of access to customer, user or training data, that operations are normal and that it is working with law enforcement. Google did not say whether model weights were taken."
+   },
+   "source": {
+    "zh": "CyberScoop",
+    "en": "CyberScoop"
+   },
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+  },
+  {
+   "id": "20261229-house-ai-ceo-hearing",
+   "date": "2026-12-29",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "五大 AI 公司執行長 2 月 9 日將到美國眾院作證",
+    "en": "Five AI chief executives to testify before a US House committee on February 9"
+   },
+   "summary": {
+    "zh": "Anthropic 的 Amodei、OpenAI 的 Altman、Meta 的祖克柏、SpaceX 的馬斯克和 Google 的皮查伊，將出席眾院能源暨商業委員會聽證會。民主黨 1 月 3 日起掌握國會兩院，即將接任主席的 Frank Pallone 說，國會有責任替 AI 訂規則。議題預計包括最強模型的開發方式、防護措施，以及對勞工和消費者的影響。",
+    "en": "Dario Amodei of Anthropic, Sam Altman of OpenAI, Mark Zuckerberg of Meta, Elon Musk of SpaceX and Sundar Pichai of Google will appear before the House Energy and Commerce Committee. Democrats take control of both chambers on January 3, and incoming chair Frank Pallone says Congress has a responsibility to set rules for AI. Questions are expected on how frontier models are built, safeguards, and effects on workers and consumers."
+   },
+   "source": {
+    "zh": "Axios（Yahoo News）",
+    "en": "Axios (Yahoo News)"
+   },
+   "url": "https://www.yahoo.com/news/politics/articles/amodei-altman-musk-zuckerberg-testify-155708141.html"
+  },
+  {
+   "id": "20261229-robbyant-series-a",
+   "date": "2026-12-29",
+   "category": "deals",
+   "nvidia": false,
+   "title": {
+    "zh": "螞蟻集團旗下機器人公司 Robbyant 募得 60 億人民幣",
+    "en": "Ant Group's robotics company Robbyant raises 6 billion yuan"
+   },
+   "summary": {
+    "zh": "這輪 A 輪約合 8.96 億美元，超過 20 家機構參與，包括中國電信的 AI 基金、深創投、君聯資本、春華資本，螞蟻集團也有跟投。Robbyant 2024 年 12 月成立，開發讓機器人感知環境、規劃並執行動作的通用模型，已在工廠搬運和包裹分揀等場景測試。資金將用於模型開發和商業化。",
+    "en": "The Series A, worth about $896 million, drew more than 20 investors including China Telecom's AI fund, Shenzhen Capital Group, Legend Capital and Primavera Capital, with Ant Group also taking part. Founded in December 2024, Robbyant builds general-purpose models that let robots perceive, plan and act, and has worked with partners on factory material handling and parcel sorting. The money will fund model development and commercialization."
+   },
+   "source": {
+    "zh": "TechNode",
+    "en": "TechNode"
+   },
+   "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+  },
+  {
+   "id": "20261229-tipsy-chat-1b",
+   "date": "2026-12-29",
+   "category": "deals",
+   "nvidia": false,
+   "title": {
+    "zh": "彭博：遭蘋果下架的 AI 陪伴 App Tipsy Chat，估值破 10 億美元",
+    "en": "Bloomberg: AI companion app Tipsy Chat, pulled by Apple, tops $1 billion valuation"
+   },
+   "summary": {
+    "zh": "彭博引述知情人士，這家中國公司新募約 3,000 萬美元，由五源資本領投，估值比前一輪翻倍。蘋果 10 月以內容疑慮把它從 App Store 下架，Android 和網頁版仍可使用。Sensor Tower 估計，7 到 9 月用戶每月花費超過 1,240 萬美元，但這是下架前的數字。公司和投資人都沒有回應。",
+    "en": "Citing people familiar with the matter, Bloomberg reports the Chinese company raised about $30 million in a round led by 5Y Capital that doubled its previous valuation. Apple removed the app in October over content concerns, though it remains on Google Play and the web. Sensor Tower estimates users spent more than $12.4 million a month from July to September, before the removal. The company and its investors did not respond."
+   },
+   "source": {
+    "zh": "The Next Web（轉述彭博）",
+    "en": "The Next Web (citing Bloomberg)"
+   },
+   "url": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed"
+  },
   {
    "id": "20261229-jefferies-44b-at-risk",
    "date": "2026-12-29",
@@ -133,6 +304,44 @@
     "en": "Economic Daily News (Taiwan)"
    },
    "url": "https://money.udn.com/money/story/5612/9968454"
+  },
+  {
+   "id": "20261228-china-agent-platforms-pullback",
+   "date": "2026-12-28",
+   "category": "products",
+   "nvidia": false,
+   "title": {
+    "zh": "百度、騰訊、阿里、字節收掉或縮減獨立 AI 代理平台",
+    "en": "Baidu, Tencent, Alibaba and ByteDance close or shrink standalone AI agent platforms"
+   },
+   "summary": {
+    "zh": "百度 AgentBuilder 12 月 31 日停止服務，騰訊的元器和 QClaw 已經關閉，阿里雲 JVS Claw 明年 3 月結束，字節的 Coze 企業版也不再收新客戶。36氪的分析認為，這類平台還沒有找到可行的商業模式，使用者又難以留住；各家正把代理功能併入辦公軟體和雲端服務。",
+    "en": "Baidu's AgentBuilder ends service on December 31, Tencent has already closed Yuanqi and QClaw, Alibaba Cloud's JVS Claw stops in March, and ByteDance's Coze enterprise edition no longer takes new customers. A 36Kr analysis says such platforms have not found a working business model and struggle to keep users. The companies are folding agent features into office software and cloud services instead."
+   },
+   "source": {
+    "zh": "Pandaily（轉述 36氪）",
+    "en": "Pandaily (citing 36Kr)"
+   },
+   "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+  },
+  {
+   "id": "20261228-skhynix-shbm-2027",
+   "date": "2026-12-28",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "韓媒：SK 海力士拚 2027 年做出直接疊在運算晶片上的記憶體原型",
+    "en": "SK hynix reportedly targets 2027 prototype of memory stacked directly on compute chips"
+   },
+   "summary": {
+    "zh": "《韓國經濟新聞》報導，SK 海力士正在清州封裝廠準備驗證設備，開發把 DRAM 直接疊在運算晶片上方的 sHBM；現在的 HBM 則是放在旁邊。縮短距離可望降低傳輸耗電，但散熱仍是難題，業界估計 2030 年前後才會商用。SK 海力士沒有公布規格、時程或客戶。",
+    "en": "The Korea Economic Daily reports that SK hynix is preparing validation equipment at its Cheongju packaging site for sHBM, which stacks DRAM directly on top of a compute chip rather than beside it as today's HBM does. Shorter connections could cut the energy used to move data, but heat remains a challenge, and an industry estimate puts commercial use around 2030. SK hynix has not published specifications, a schedule or customers."
+   },
+   "source": {
+    "zh": "Guru3D（轉述《韓國經濟新聞》）",
+    "en": "Guru3D (citing The Korea Economic Daily)"
+   },
+   "url": "https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic/"
   },
   {
    "id": "20261228-nvidia-bribery-probe",
@@ -1235,6 +1444,25 @@
     "en": "TechSpot (citing The Guardian)"
    },
    "url": "https://www.techspot.com/news/115106-blocked-nvidia-orders-flooding-secondhand-gpu-market.html"
+  },
+  {
+   "id": "20261223-senator-fbi-huang-devices",
+   "date": "2026-12-23",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "美參議員要求 FBI 扣下 Nvidia 與黃仁勳的裝置做鑑識",
+    "en": "US senator asks FBI to take custody of devices belonging to Nvidia and Jensen Huang"
+   },
+   "summary": {
+    "zh": "民主黨參議員 Lisa Blunt Rochester 12 月 21 日致函 FBI，要求查明 Megaspeed 前高層等人是否接觸過 Nvidia 的敏感資訊，並在 1 月 15 日前提出書面報告。Nvidia 的外部律師 12 月 18 日表示，公司已採取適當措施保存相關資料。FBI 沒有公開證實是否會照辦。",
+    "en": "Democratic Senator Lisa Blunt Rochester wrote to the FBI on December 21 asking it to determine whether a former Megaspeed executive or others at that company accessed sensitive Nvidia information, and to deliver a written report by January 15. Nvidia's outside counsel said on December 18 that the company had taken appropriate steps to preserve the requested materials. The FBI has not publicly confirmed whether it will act."
+   },
+   "source": {
+    "zh": "Law Commentary",
+    "en": "Law Commentary"
+   },
+   "url": "https://www.lawcommentary.com/articles/nvidia-ceo-jensen-huang-fbi-device-seizure-chip-smuggling"
   },
   {
    "id": "20261223-us-china-truce-extended",
