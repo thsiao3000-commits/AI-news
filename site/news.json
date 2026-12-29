@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-29T17:35+08:00",
+ "updated": "2026-12-29T17:55+08:00",
  "items": [
+  {
+   "id": "20261229-jefferies-44b-at-risk",
+   "date": "2026-12-29",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "晶片法案元旦生效，Jefferies 估 Nvidia 2027 年最多 440 億美元營收有風險",
+    "en": "Chip bill takes effect January 1; Jefferies sees up to $44 billion of Nvidia revenue at risk in 2027"
+   },
+   "summary": {
+    "zh": "Jefferies 估計，新法加上既有的海外資料中心限制，可能讓 Nvidia 2027 年最多 440 億美元資料中心營收受影響，約占 2028 會計年度預期營收 6%；這是風險估算，不是已確定的損失。Nvidia 申報文件顯示，總部在中國與香港的客戶會計年度第 3 季貢獻 110.5 億美元，高於一年前的 29.7 億。美股元旦休市，法案生效後首個交易日是 1 月 4 日。",
+    "en": "Jefferies estimates the new law, together with existing curbs on overseas data centers, could put up to $44 billion of Nvidia's 2027 data center revenue at risk, about 6% of expected fiscal 2028 revenue. That is a risk estimate, not a confirmed loss. Nvidia's filings show customers headquartered in China and Hong Kong brought in $11.05 billion in the fiscal third quarter, up from $2.97 billion a year earlier. US markets are closed on New Year's Day, so the first trading session under the law is January 4."
+   },
+   "source": {
+    "zh": "Invezz",
+    "en": "Invezz"
+   },
+   "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/"
+  },
+  {
+   "id": "20261229-openai-sell-jalapeno",
+   "date": "2026-12-29",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "金融時報：OpenAI 打算對外賣自研 AI 晶片，跟 Nvidia 搶推論市場",
+    "en": "FT: OpenAI plans to sell its in-house AI chip, a potential rival to Nvidia in inference"
+   },
+   "summary": {
+    "zh": "《金融時報》引述知情人士報導，OpenAI 計畫把與博通共同開發的推論晶片 Jalapeño 賣給外部客戶，藉此增加營收、支撐上市估值。OpenAI 同時也是 Nvidia 的合作對象，兩家去年簽過 10 GW 意向書；文章作者認為，外賣晶片可能壓縮 Nvidia 在推論市場的利潤。OpenAI 尚未正式宣布，銷量、價格和買家都沒有公開。",
+    "en": "The Financial Times, citing people familiar with the matter, reports that OpenAI plans to sell Jalapeño, the inference chip it developed with Broadcom, to outside customers to lift revenue ahead of a planned IPO. OpenAI is also an Nvidia partner, with a 10-gigawatt letter of intent signed last year; the article's author argues outside sales could squeeze Nvidia's inference margins. OpenAI has not announced the plan, and no volumes, prices or buyers are public."
+   },
+   "source": {
+    "zh": "36氪英文版（轉述《金融時報》）",
+    "en": "36Kr (citing the Financial Times)"
+   },
+   "url": "https://eu.36kr.com/en/p/4132700588434945"
+  },
+  {
+   "id": "20261229-jd-3m-robots",
+   "date": "2026-12-29",
+   "category": "products",
+   "nvidia": false,
+   "title": {
+    "zh": "京東：五年內要採購 300 萬台機器人、100 萬輛無人車",
+    "en": "JD.com plans to buy 3 million robots and 1 million driverless vehicles in five years"
+   },
+   "summary": {
+    "zh": "京東在江蘇宿遷設立 AI 代理、機器人、無人機和無人車的全球營運中心，執行長許冉並說，五年內還要採購 10 萬架無人機、布局 80 多個機器人產業基地。她表示，創辦人劉強東今年在內部推動計畫，要盡力保住第一線員工的工作。以上是公司的規劃，不是已簽的訂單。",
+    "en": "JD.com is opening global operations centers for AI agents, robots, drones and driverless vehicles in Suqian, Jiangsu. CEO Sandy Xu said it also plans to buy 100,000 drones and set up more than 80 robotics bases over the same period, and that founder Richard Liu started an internal program this year to protect frontline jobs. These are company plans, not signed orders."
+   },
+   "source": {
+    "zh": "觀點網",
+    "en": "Guandian"
+   },
+   "url": "https://www.guandian.hk/article/20261229/10109032.html"
+  },
+  {
+   "id": "20261229-claude-desktop-device-test",
+   "date": "2026-12-29",
+   "category": "products",
+   "nvidia": false,
+   "title": {
+    "zh": "Anthropic 撤下 Claude 桌面版的裝置檢查測試，並刪除收集的資料",
+    "en": "Anthropic pulls a device-check test from Claude Desktop and deletes the data"
+   },
+   "summary": {
+    "zh": "這項防詐測試 12 月 15 日到 27 日在不到 10% 的個人帳號上執行，目的是找出大量開設的假帳號和轉賣使用權的人，會收集裝置識別碼、硬體與網路資訊。開發者揭露後引發隱私批評。Anthropic 說測試沒有讀取對話或文件，但承認程式碼涵蓋範圍超過所需；企業版和 API 帳號不受影響。",
+    "en": "The fraud-prevention test ran from December 15 to 27 on fewer than 10% of individual accounts to find bulk-created fake accounts and people reselling access, collecting device identifiers plus hardware and network details. It drew privacy criticism after developers exposed it. Anthropic says it did not read chats or documents but admits the code was broader than needed; enterprise and API accounts were not covered."
+   },
+   "source": {
+    "zh": "The Tribune（ANI 通訊社）",
+    "en": "The Tribune (ANI)"
+   },
+   "url": "https://www.tribuneindia.com/news/business/anthropic-withdraws-claude-fraud-prevention-test-amid-privacy-concerns-says-data-will-be-deleted"
+  },
   {
    "id": "20261229-musk-denies-spacex-discount",
    "date": "2026-12-29",
@@ -57,6 +133,139 @@
     "en": "Economic Daily News (Taiwan)"
    },
    "url": "https://money.udn.com/money/story/5612/9968454"
+  },
+  {
+   "id": "20261228-nvidia-bribery-probe",
+   "date": "2026-12-28",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "英媒：Nvidia 調查員工涉收賄 10 萬美元、替犯罪集團取得晶片",
+    "en": "Nvidia probes claim that an employee took $100,000 to help a crime group get chips, UK paper reports"
+   },
+   "summary": {
+    "zh": "《星期日泰晤士報》報導，吹哨者 8 月向 Nvidia 舉報，稱一名資深員工收下 10 萬美元現金等好處，協助與愛爾蘭 Kinahan 犯罪集團有關的中間人，從中東供應鏈取得 AI 晶片。Nvidia 正在調查。指控尚未證實，也不清楚該集團是否真的拿到晶片。",
+    "en": "The Sunday Times reports that a whistleblower told Nvidia in August that a senior employee accepted $100,000 in cash and other perks to help a middleman linked to Ireland's Kinahan crime group obtain AI chips through the Middle Eastern supply chain. Nvidia is investigating. The claims are unproven, and it is unclear whether the group ever received any chips."
+   },
+   "source": {
+    "zh": "Tom's Hardware（轉述《星期日泰晤士報》）",
+    "en": "Tom's Hardware (citing The Sunday Times)"
+   },
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+  },
+  {
+   "id": "20261228-nemotron-2t",
+   "date": "2026-12-28",
+   "category": "products",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 研究員透露：約 2 兆參數的旗艦 Nemotron 模型開發中",
+    "en": "Nvidia researcher says a roughly 2-trillion-parameter flagship Nemotron is in the works"
+   },
+   "summary": {
+    "zh": "Nvidia 預訓練研究員 George Grigorev 受訪時說，公司正在開發旗艦 Nemotron 模型，總參數約 2 兆、每次運算啟用約 1,000 億，預計 2027 年稍晚推出。他說重點放在推論速度，並以 Vera Rubin 平台提高處理量。Nvidia 尚未正式發表這款模型，也沒有確切日期。",
+    "en": "George Grigorev, a pretraining researcher at Nvidia, said in an interview that the company is building a flagship Nemotron model with about 2 trillion total parameters and about 100 billion active at a time, due later in 2027. He said the focus is on inference speed and higher throughput on the Vera Rubin platform. Nvidia has not formally announced the model or given a date."
+   },
+   "source": {
+    "zh": "Wccftech",
+    "en": "Wccftech"
+   },
+   "url": "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/"
+  },
+  {
+   "id": "20261228-wedbush-spacex-nvidia",
+   "date": "2026-12-28",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Wedbush：SpaceX 若達成擴建目標，Nvidia 將拿下最大份額",
+    "en": "Wedbush: Nvidia would capture the largest share if SpaceX hits its buildout targets"
+   },
+   "summary": {
+    "zh": "Wedbush 分析師認為，《紐約時報》所報 SpaceX 約 2,500 億美元的 Nvidia 晶片採購，與馬斯克 2027 年新增 10 GW 算力的說法相符，Nvidia 會是最大受惠者。不過 SpaceX 已揭露的 2027 年具約束力承諾只有 255.7 億美元，也不清楚報導的金額是否包含最高 513 億美元的晶片設備租賃。",
+    "en": "Wedbush analysts say the roughly $250 billion in Nvidia chip purchases by SpaceX reported by The New York Times fits Elon Musk's talk of adding 10 gigawatts of computing in 2027, and that Nvidia would take the largest share of that spending. SpaceX's disclosed binding commitments for 2027 total only $25.57 billion, and it is unclear whether the reported figure includes a chip equipment lease worth up to $51.3 billion."
+   },
+   "source": {
+    "zh": "Finimize",
+    "en": "Finimize"
+   },
+   "url": "https://finimize.com/content/spacex-chip-plans-could-add-to-nvidia-sales"
+  },
+  {
+   "id": "20261228-asus-ces-gpu-wording",
+   "date": "2026-12-28",
+   "category": "products",
+   "nvidia": true,
+   "title": {
+    "zh": "華碩刪掉 CES「次世代顯示卡」字眼，Nvidia 新一代遊戲顯卡時程未明",
+    "en": "ASUS drops “next-generation graphics cards” from CES teaser; timing of Nvidia's next gaming GPUs unclear"
+   },
+   "summary": {
+    "zh": "華碩把 1 月 5 日 CES 活動新聞稿裡的「次世代顯示卡」改成「創新顯示卡」，沒有說明原因，外界因此降低對 Nvidia 新一代遊戲顯卡在展中亮相的期待。有爆料者稱採用 Rubin 架構的 RTX 60 系列可能要到 2028 年，未經證實；Nvidia 尚未公布時程。",
+    "en": "ASUS changed “next-generation graphics cards” to “innovative graphics card” in the press release for its January 5 CES event without explaining why, lowering expectations that new Nvidia gaming GPUs will appear at the show. One leaker suggests the Rubin-based RTX 60 series may not arrive until 2028, which is unconfirmed. Nvidia has not announced a schedule."
+   },
+   "source": {
+    "zh": "Tom's Hardware",
+    "en": "Tom's Hardware"
+   },
+   "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions"
+  },
+  {
+   "id": "20261228-cxmt-off-1260h",
+   "date": "2026-12-28",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "美國防部把長鑫存儲移出中國軍方企業名單，美光、SK 海力士走低",
+    "en": "Pentagon drops CXMT from its Chinese military companies list; Micron and SK hynix slip"
+   },
+   "summary": {
+    "zh": "長鑫存儲（CXMT）是中國最大的 DRAM 廠，與美光、SK 海力士競爭。消息傳出後，兩家公司股價週一盤中都跌約 3%。華為、比亞迪和騰訊仍在名單上。AI 需求造成記憶體缺貨，讓美光等業者得以漲價，市場因此關注長鑫的動向。",
+    "en": "CXMT is China's largest DRAM maker and competes with Micron and SK hynix, whose shares each fell about 3% during Monday trading after the news. Huawei, BYD and Tencent remain on the list. AI demand has caused a memory shortage that lets Micron and others raise prices, which is why CXMT's position is being watched."
+   },
+   "source": {
+    "zh": "Yahoo Finance",
+    "en": "Yahoo Finance"
+   },
+   "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
+  },
+  {
+   "id": "20261228-crunchbase-800b",
+   "date": "2026-12-28",
+   "category": "deals",
+   "nvidia": false,
+   "title": {
+    "zh": "Crunchbase：今年全球新創募資破 8,000 億美元，AI 拿走 6,000 億",
+    "en": "Crunchbase: startup funding tops $800 billion in 2026, with $600 billion going to AI"
+   },
+   "summary": {
+    "zh": "兩個數字都是歷年最高，AI 公司的募資額是 2025 年的兩倍多。今年也出現多項紀錄：OpenAI 3 月募得 1,220 億美元，是最大單筆新創投資；Anthropic 11 月上市募得 916 億美元；SpaceX 以 600 億美元估值買下寫程式工具 Cursor。",
+    "en": "Both figures are the highest on record, and AI companies raised more than double their 2025 total. The year set other records too: OpenAI's $122 billion round in March was the largest single startup investment, Anthropic raised $91.6 billion in its November IPO, and SpaceX bought coding tool Cursor at a $60 billion valuation."
+   },
+   "source": {
+    "zh": "Crunchbase News",
+    "en": "Crunchbase News"
+   },
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
+  },
+  {
+   "id": "20261228-chuncheon-ai-datacenter",
+   "date": "2026-12-28",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "LG 電子等韓企聯手，春川 4 兆韓元 AI 資料中心通過審查",
+    "en": "LG Electronics and partners clear review for a 4 trillion won AI data center in Chuncheon"
+   },
+   "summary": {
+    "zh": "由 Koramco 資產管理主導的團隊通過春川市的事業計畫評選，將分期蓋三棟、合計 240 MW 的資料中心，總經費約 4 兆韓元。LG 電子和 LS Electric 負責冷卻與電力設備。目標 2027 年動工、2029 年開始營運、2032 年全部完工。",
+    "en": "A consortium led by Koramco Asset Management passed Chuncheon city's review of its business plan for three data center buildings totaling 240 MW, built in phases at a cost of about 4 trillion won. LG Electronics and LS Electric are to handle cooling and power equipment. The targets are to break ground in 2027, start operating in 2029 and finish in 2032."
+   },
+   "source": {
+    "zh": "AI Times（韓國）",
+    "en": "AI Times (South Korea)"
+   },
+   "url": "https://aitimes.com/news/articleView.html?idxno=218910"
   },
   {
    "id": "20261228-china-ai-law-first-reading",
@@ -285,6 +494,25 @@
     "en": "TrendForce (citing Hankyung)"
    },
    "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+  },
+  {
+   "id": "20261227-omdia-hbm-share",
+   "date": "2026-12-27",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "Omdia：Nvidia 占全球 HBM 需求比重，2027 年將降到 43%",
+    "en": "Omdia sees Nvidia's share of global HBM demand falling to 43% in 2027"
+   },
+   "summary": {
+    "zh": "研究機構 Omdia 預測，Nvidia 占高頻寬記憶體（HBM）需求的比重，將從 2025 年的 71% 降到今年的 57%，明年再降到 43%。明年 HBM 供貨價則比今年高 50% 至 90%。另一家機構 Counterpoint 預估，三星明年出貨市占 40%，將超過 SK 海力士的 37%。以上都是預測。",
+    "en": "Research firm Omdia projects Nvidia's share of demand for high-bandwidth memory (HBM) will drop from 71% in 2025 to 57% this year and 43% next year, while 2027 HBM supply prices are set 50% to 90% above this year's. Separately, Counterpoint expects Samsung to take 40% of shipments next year, passing SK hynix at 37%. All of these are forecasts."
+   },
+   "source": {
+    "zh": "韓國中央日報英文版",
+    "en": "Korea JoongAng Daily"
+   },
+   "url": "https://www.koreajoongangdaily.com/business/samsung-eyes-hbm-crown-as-nvidias-dominance-wanes/13040940"
   },
   {
    "id": "20261227-trump-chip-bill-unsigned",
