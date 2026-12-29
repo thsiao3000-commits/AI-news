@@ -42,7 +42,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px}
 footer .wrap{padding-top:16px;padding-bottom:28px}
 @media(prefers-reduced-motion:no-preference){article{transition:opacity .2s}}
-.top{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;font-size:14px;padding-top:8px;padding-bottom:8px}
+header .wrap.top{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;font-size:14px;padding-top:8px;padding-bottom:8px}
 .top b{font-weight:700}
 .top button{margin-inline-start:auto;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid rgb(255 255 255/.55);background:transparent;color:#fff;font:500 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .top button:focus-visible{outline-color:#fff}
