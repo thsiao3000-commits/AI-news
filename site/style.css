@@ -13,13 +13,10 @@ h1{font:700 clamp(32px,6vw,46px)/1.1 "Noto Serif TC",serif;margin:0 0 8px;letter
 .stats b{display:block;font:700 28px/1.1 "Noto Serif TC",serif}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{padding-top:12px;padding-bottom:12px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
 .chip{flex:none;min-height:40px;padding:0 15px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--head);border-color:var(--head);color:#fff}
 .chip span{opacity:.75;margin-inline-start:4px;font-size:13px}
-.opts{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:14px;color:var(--sub)}
-.opts label{display:flex;align-items:center;gap:8px;min-height:40px;cursor:pointer}
-.opts input{width:18px;height:18px;accent-color:var(--acc)}
 .sync{font-size:13px}
 main .wrap{padding-top:8px;padding-bottom:48px}
 .day{font:700 15px "Noto Sans TC",sans-serif;color:var(--sub);margin:26px 0 6px}
@@ -47,7 +44,7 @@ header .wrap.top{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;fon
 .top button{margin-inline-start:auto;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid rgb(255 255 255/.55);background:transparent;color:#fff;font:500 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .top button:focus-visible{outline-color:#fff}
 header .wrap.main{padding-top:14px}
-.nv{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:46px;margin-bottom:10px;padding:6px 14px;border-radius:10px;border:2px solid var(--nv);background:var(--card);color:var(--nv);font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
+.nv{display:flex;align-items:center;justify-content:center;gap:9px;flex:1;min-height:46px;padding:6px 14px;border-radius:10px;border:2px solid var(--nv);background:var(--card);color:var(--nv);font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
 .nv[aria-pressed=true]{background:var(--nv);color:var(--bg)}
 .nv:focus-visible{outline-color:var(--nv)}
 .nv span{font-weight:500;font-size:14px}
@@ -55,5 +52,9 @@ header .wrap.main{padding-top:14px}
 .newver{margin:0;padding:10px 18px;text-align:center;background:var(--accbg);color:var(--ink);font-size:15px}
 .newver button,.more{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--acc);background:var(--card);color:var(--acc);font:500 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .more{display:block;width:100%;margin-top:20px}
+.two{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.hide{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;color:var(--sub);cursor:pointer}
+.hide input{width:20px;height:20px;accent-color:var(--acc)}
+@media(min-width:760px){.chips{flex-wrap:wrap;overflow:visible}}
 [hidden]{display:none!important}
 @media(max-width:520px){.chip{min-height:42px;padding:0 13px}.btn{min-height:44px}}

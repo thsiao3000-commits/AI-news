@@ -1,7 +1,7 @@
 {
 'use strict';
 /* 版本：改網站才要換，和 package.json、package-lock.json、version.json、index.html 的 ?v= 一致（檢查會擋）。只加新聞不用換 */
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const PAGE = 40;
 const CATS = { earnings: ['財報與營收', 'Earnings'], deals: ['融資與併購', 'Deals & funding'], products: ['產品與合作', 'Products'], chips: ['晶片與算力', 'Chips & compute'], policy: ['政策法規', 'Policy & law'], market: ['股價與評等', 'Stock & ratings'] };
 const star = f => `<svg viewBox="0 0 24 24" ${f ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2"'} aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>`;
@@ -50,7 +50,7 @@ function render() {
   for (const i of scope) { n[i.category] = (n[i.category] || 0) + 1; if (mk(i).fav) fav++; if (!mk(i).read) unread++; }
   $('stats').innerHTML = [[scope.length, _(ui.nv ? '則 NVIDIA 新聞' : '則新聞', ui.nv ? 'NVIDIA stories' : 'stories')], [unread, _('則未讀', 'unread')], [fav, _('則收藏', 'saved')]].map(([a, b]) => `<div><b>${a}</b>${b}</div>`).join('');
   $('nv').setAttribute('aria-pressed', ui.nv);
-  $('nv').innerHTML = `${ui.nv ? _('正在只看 NVIDIA，按這裡看全部', 'Showing NVIDIA only. Tap for all news') : _('只看 NVIDIA 相關新聞', 'NVIDIA news only')} <span>${ui.nv ? '' : nvN}</span>`;
+  $('nv').innerHTML = `${ui.nv ? _('只看 NVIDIA 中 ✕', 'NVIDIA only ✕') : _('只看 NVIDIA', 'NVIDIA only')} <span>${ui.nv ? '' : nvN}</span>`;
   const cats = ['all', ...Object.keys(CATS).filter(k => n[k] || k === ui.cat), 'fav']; if (!cats.includes(ui.cat)) ui.cat = 'all';
   $('chips').innerHTML = cats.map(k => `<button type="button" class="chip" data-cat="${k}" aria-pressed="${k === ui.cat}">${k === 'all' ? _('全部', 'All') : k === 'fav' ? '★ ' + _('收藏', 'Saved') : esc(catName(k))}<span>${k === 'all' ? scope.length : k === 'fav' ? fav : n[k] || 0}</span></button>`).join('');
   $('hideRead').checked = !!ui.hideRead;

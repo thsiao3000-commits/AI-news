@@ -79,6 +79,8 @@ git push origin main
 
 ## 6. 確認
 
-推上去後，GitHub Actions 的「檢查、測試與上線」大約要幾分鐘。兩個工作都成功後，讀 `https://thsiao3000-commits.github.io/AI-news/news.json`，`updated` 要是這次的時間。
+推上去後，GitHub Actions 的「檢查、測試與上線」大約要幾分鐘。用 `gh api "repos/thsiao3000-commits/AI-news/actions/runs?per_page=1" --jq '.workflow_runs[0]|[.head_sha[0:7],.status,.conclusion]|@tsv'` 看結果，commit 要是剛推的那個，`conclusion` 要是 `success`，才算上線。
+
+能連到 github.io 的話，再讀 `https://thsiao3000-commits.github.io/AI-news/news.json`，`updated` 要是這次的時間。有些執行環境的指令列連不到 github.io，那就用讀網頁的工具，或以 Actions 的結果為準。
 
 沒通過時網站會停在前一版。看失敗的那一步，修好資料再推一次；不要為了通過而刪掉或放寬測試。
