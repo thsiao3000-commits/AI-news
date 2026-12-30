@@ -1,26 +1,10 @@
 {
  "updated": "2026-12-30T07:24+08:00",
- "added": {
-  "date": "2026-12-30",
-  "ids": [
-   "20261230-nvidia-close-14011",
-   "20261229-nvidia-customers-alternatives",
-   "20261229-lt-ltn-compute-gigawatt",
-   "20261229-tencent-enflame-2028",
-   "20261229-moore-threads-s6000",
-   "20261229-google-gemini-code-theft",
-   "20261229-house-ai-ceo-hearing",
-   "20261229-robbyant-series-a",
-   "20261229-tipsy-chat-1b",
-   "20261228-china-agent-platforms-pullback",
-   "20261228-skhynix-shbm-2027",
-   "20261223-senator-fbi-huang-devices"
-  ]
- },
  "items": [
   {
    "id": "20261230-nvidia-close-14011",
    "date": "2026-12-30",
+   "added": "2026-12-30",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -40,6 +24,7 @@
   {
    "id": "20261229-nvidia-customers-alternatives",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -59,6 +44,7 @@
   {
    "id": "20261229-lt-ltn-compute-gigawatt",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -78,6 +64,7 @@
   {
    "id": "20261229-tencent-enflame-2028",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -97,6 +84,7 @@
   {
    "id": "20261229-moore-threads-s6000",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -116,6 +104,7 @@
   {
    "id": "20261229-google-gemini-code-theft",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -135,6 +124,7 @@
   {
    "id": "20261229-house-ai-ceo-hearing",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -154,6 +144,7 @@
   {
    "id": "20261229-robbyant-series-a",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -173,6 +164,7 @@
   {
    "id": "20261229-tipsy-chat-1b",
    "date": "2026-12-29",
+   "added": "2026-12-30",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -192,6 +184,7 @@
   {
    "id": "20261229-jefferies-44b-at-risk",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -211,6 +204,7 @@
   {
    "id": "20261229-openai-sell-jalapeno",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -230,6 +224,7 @@
   {
    "id": "20261229-jd-3m-robots",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -249,6 +244,7 @@
   {
    "id": "20261229-claude-desktop-device-test",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -268,6 +264,7 @@
   {
    "id": "20261229-musk-denies-spacex-discount",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -287,6 +284,7 @@
   {
    "id": "20261229-huang-share-gift",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -306,6 +304,7 @@
   {
    "id": "20261229-lease-model-taiwan-odm",
    "date": "2026-12-29",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -325,6 +324,7 @@
   {
    "id": "20261228-china-agent-platforms-pullback",
    "date": "2026-12-28",
+   "added": "2026-12-30",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -344,6 +344,7 @@
   {
    "id": "20261228-skhynix-shbm-2027",
    "date": "2026-12-28",
+   "added": "2026-12-30",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -363,6 +364,7 @@
   {
    "id": "20261228-nvidia-bribery-probe",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -382,6 +384,7 @@
   {
    "id": "20261228-nemotron-2t",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -401,6 +404,7 @@
   {
    "id": "20261228-wedbush-spacex-nvidia",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -420,6 +424,7 @@
   {
    "id": "20261228-asus-ces-gpu-wording",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -439,6 +444,7 @@
   {
    "id": "20261228-cxmt-off-1260h",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -458,6 +464,7 @@
   {
    "id": "20261228-crunchbase-800b",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -477,6 +484,7 @@
   {
    "id": "20261228-chuncheon-ai-datacenter",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -496,6 +504,7 @@
   {
    "id": "20261228-china-ai-law-first-reading",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -515,6 +524,7 @@
   {
    "id": "20261228-ai-safety-court-filings",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -534,6 +544,7 @@
   {
    "id": "20261228-korea-chip-stocks-waiver",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -553,6 +564,7 @@
   {
    "id": "20261228-munters-cooling-450m",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -572,6 +584,7 @@
   {
    "id": "20261228-meta-muse-germany-warning",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -591,6 +604,7 @@
   {
    "id": "20261228-aws-openai-managed-agents",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -610,6 +624,7 @@
   {
    "id": "20261228-singapore-charges-megaspeed",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -629,6 +644,7 @@
   {
    "id": "20261228-nvidia-flat-chip-bill",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -648,6 +664,7 @@
   {
    "id": "20261228-forecast-excludes-china",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "earnings",
    "nvidia": true,
    "title": {
@@ -667,6 +684,7 @@
   {
    "id": "20261228-slt-reorg",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -686,6 +704,7 @@
   {
    "id": "20261228-taiwan-odm-vera-rubin-2027",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -705,6 +724,7 @@
   {
    "id": "20261228-hbm-fewer-layers",
    "date": "2026-12-28",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -724,6 +744,7 @@
   {
    "id": "20261227-omdia-hbm-share",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -743,6 +764,7 @@
   {
    "id": "20261227-trump-chip-bill-unsigned",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -762,6 +784,7 @@
   {
    "id": "20261227-google-gemini-cryptanalysis",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -781,6 +804,7 @@
   {
    "id": "20261227-spacex-colossus3-appeals",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -800,6 +824,7 @@
   {
    "id": "20261227-mega-rounds-410b",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -819,6 +844,7 @@
   {
    "id": "20261227-skhynix-hbm4e",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -838,6 +864,7 @@
   {
    "id": "20261227-nscale-monarch-collapse",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -857,6 +884,7 @@
   {
    "id": "20261227-china-humanoid-failures",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -876,6 +904,7 @@
   {
    "id": "20261227-korea-ma-record",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -895,6 +924,7 @@
   {
    "id": "20261227-supermicro-share-increase",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -914,6 +944,7 @@
   {
    "id": "20261227-mckinsey-token-bill",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "earnings",
    "nvidia": false,
    "title": {
@@ -933,6 +964,7 @@
   {
    "id": "20261227-doctors-not-ai-act",
    "date": "2026-12-27",
+   "added": "2026-12-28",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -952,6 +984,7 @@
   {
    "id": "20261227-frontier-model-company",
    "date": "2026-12-27",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -971,6 +1004,7 @@
   {
    "id": "20261226-outgoing-officials-datacenters",
    "date": "2026-12-26",
+   "added": "2026-12-28",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -990,6 +1024,7 @@
   {
    "id": "20261226-tencent-youtu",
    "date": "2026-12-26",
+   "added": "2026-12-28",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1009,6 +1044,7 @@
   {
    "id": "20261225-claude-saved-logins",
    "date": "2026-12-25",
+   "added": "2026-12-28",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1028,6 +1064,7 @@
   {
    "id": "20261225-idc-china-ai-cloud",
    "date": "2026-12-25",
+   "added": "2026-12-27",
    "category": "earnings",
    "nvidia": false,
    "title": {
@@ -1047,6 +1084,7 @@
   {
    "id": "20261225-straive-india-ipo",
    "date": "2026-12-25",
+   "added": "2026-12-27",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1066,6 +1104,7 @@
   {
    "id": "20261225-notepad-paint-paywall",
    "date": "2026-12-25",
+   "added": "2026-12-27",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1085,6 +1124,7 @@
   {
    "id": "20261225-china-ai-law-draft",
    "date": "2026-12-25",
+   "added": "2026-12-27",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1104,6 +1144,7 @@
   {
    "id": "20261225-sbenergy-ipo-pause",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -1123,6 +1164,7 @@
   {
    "id": "20261225-japan-160tn-plan",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1142,6 +1184,7 @@
   {
    "id": "20261225-frontier-forum-nvidia-spacex",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1161,6 +1204,7 @@
   {
    "id": "20261225-amazon-instinct",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1180,6 +1224,7 @@
   {
    "id": "20261225-bytedance-wu-yonghui",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1199,6 +1244,7 @@
   {
    "id": "20261225-cerebras-lifespan-suit",
    "date": "2026-12-25",
+   "added": "2026-12-26",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -1218,6 +1264,7 @@
   {
    "id": "20261225-supermicro-nyt-diversion",
    "date": "2026-12-25",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1237,6 +1284,7 @@
   {
    "id": "20261225-analyst-target-cuts",
    "date": "2026-12-25",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -1256,6 +1304,7 @@
   {
    "id": "20261224-ny-data-center-law",
    "date": "2026-12-24",
+   "added": "2026-12-27",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1275,6 +1324,7 @@
   {
    "id": "20261224-india-ai-consultation",
    "date": "2026-12-24",
+   "added": "2026-12-27",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1294,6 +1344,7 @@
   {
    "id": "20261224-memory-seven-year-deals",
    "date": "2026-12-24",
+   "added": "2026-12-27",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -1313,6 +1364,7 @@
   {
    "id": "20261224-openai-sound-generation",
    "date": "2026-12-24",
+   "added": "2026-12-27",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1332,6 +1384,7 @@
   {
    "id": "20261224-meta-entrepreneur-filing",
    "date": "2026-12-24",
+   "added": "2026-12-27",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1351,6 +1404,7 @@
   {
    "id": "20261224-dutch-court-meta-glasses",
    "date": "2026-12-24",
+   "added": "2026-12-26",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1370,6 +1424,7 @@
   {
    "id": "20261224-trump-will-sign-chip-bill",
    "date": "2026-12-24",
+   "added": "2026-12-25",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1389,6 +1444,7 @@
   {
    "id": "20261224-elephantech-series-f",
    "date": "2026-12-24",
+   "added": "2026-12-25",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1408,6 +1464,7 @@
   {
    "id": "20261224-skhynix-10b-fund",
    "date": "2026-12-24",
+   "added": "2026-12-24",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -1427,6 +1484,7 @@
   {
    "id": "20261224-senator-nvidia-tax-breaks",
    "date": "2026-12-24",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1446,6 +1504,7 @@
   {
    "id": "20261224-secondhand-gpu-glut",
    "date": "2026-12-24",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -1465,6 +1524,7 @@
   {
    "id": "20261223-senator-fbi-huang-devices",
    "date": "2026-12-23",
+   "added": "2026-12-30",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1484,6 +1544,7 @@
   {
    "id": "20261223-us-china-truce-extended",
    "date": "2026-12-23",
+   "added": "2026-12-26",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1503,6 +1564,7 @@
   {
    "id": "20261223-cohere-aleph-alpha-closed",
    "date": "2026-12-23",
+   "added": "2026-12-26",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1522,6 +1584,7 @@
   {
    "id": "20261223-newera-180mw-lease",
    "date": "2026-12-23",
+   "added": "2026-12-26",
    "category": "chips",
    "nvidia": false,
    "title": {
@@ -1541,6 +1604,7 @@
   {
    "id": "20261223-spacex-nvidia-250b",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -1560,6 +1624,7 @@
   {
    "id": "20261223-china-rare-earth-retaliation",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1579,6 +1644,7 @@
   {
    "id": "20261223-altman-federal-ai-agency",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1598,6 +1664,7 @@
   {
    "id": "20261223-doj-drops-colorado-ai",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1617,6 +1684,7 @@
   {
    "id": "20261223-skhynix-sanjose-testbed",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -1636,6 +1704,7 @@
   {
    "id": "20261223-factory-composite",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1655,6 +1724,7 @@
   {
    "id": "20261223-grammarly-settlement",
    "date": "2026-12-23",
+   "added": "2026-12-25",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1674,6 +1744,7 @@
   {
    "id": "20261223-trump-chip-bill-noncommittal",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1693,6 +1764,7 @@
   {
    "id": "20261223-anthropic-two-day-drop",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "earnings",
    "nvidia": false,
    "title": {
@@ -1712,6 +1784,7 @@
   {
    "id": "20261223-nvidia-70bn-investments",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -1731,6 +1804,7 @@
   {
    "id": "20261223-paloalto-terra",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1750,6 +1824,7 @@
   {
    "id": "20261223-beijing-court-ai-layoff",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1769,6 +1844,7 @@
   {
    "id": "20261223-metr-anthropic-controls",
    "date": "2026-12-23",
+   "added": "2026-12-24",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1788,6 +1864,7 @@
   {
    "id": "20261223-china-512m-restricted-deals",
    "date": "2026-12-23",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1807,6 +1884,7 @@
   {
    "id": "20261223-alibaba-code-b300-l20d",
    "date": "2026-12-23",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1826,6 +1904,7 @@
   {
    "id": "20261223-pwc-auditor-scrutiny",
    "date": "2026-12-23",
+   "added": "2026-12-29",
    "category": "earnings",
    "nvidia": true,
    "title": {
@@ -1845,6 +1924,7 @@
   {
    "id": "20261222-mujin-168m",
    "date": "2026-12-22",
+   "added": "2026-12-27",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1864,6 +1944,7 @@
   {
    "id": "20261222-minimax-eda",
    "date": "2026-12-22",
+   "added": "2026-12-25",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -1883,6 +1964,7 @@
   {
    "id": "20261222-openai-financial-services",
    "date": "2026-12-22",
+   "added": "2026-12-24",
    "category": "products",
    "nvidia": false,
    "title": {
@@ -1902,6 +1984,7 @@
   {
    "id": "20261222-japan-overseas-compute",
    "date": "2026-12-22",
+   "added": "2026-12-24",
    "category": "policy",
    "nvidia": false,
    "title": {
@@ -1921,6 +2004,7 @@
   {
    "id": "20261222-pickle-series-a",
    "date": "2026-12-22",
+   "added": "2026-12-24",
    "category": "deals",
    "nvidia": false,
    "title": {
@@ -1940,6 +2024,7 @@
   {
    "id": "20261222-jetson-iranian-drones",
    "date": "2026-12-22",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -1959,6 +2044,7 @@
   {
    "id": "20261222-sp-downgrade",
    "date": "2026-12-22",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -1978,6 +2064,7 @@
   {
    "id": "20261222-vera-rubin-cpo-letter",
    "date": "2026-12-22",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -1997,6 +2084,7 @@
   {
    "id": "20261222-epoch-euv-share",
    "date": "2026-12-22",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -2016,6 +2104,7 @@
   {
    "id": "20261221-wsj-southeast-asia-executives",
    "date": "2026-12-21",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2035,6 +2124,7 @@
   {
    "id": "20261221-senators-doj-hugging-face",
    "date": "2026-12-21",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2054,6 +2144,7 @@
   {
    "id": "20261221-huang-letter-compliance",
    "date": "2026-12-21",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2073,6 +2164,7 @@
   {
    "id": "20261221-eu-to-review-hugging-face",
    "date": "2026-12-21",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2092,6 +2184,7 @@
   {
    "id": "20261221-jpmorgan-cowos-cut",
    "date": "2026-12-21",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -2111,6 +2204,7 @@
   {
    "id": "20261220-entity-list-nvidia-backed-ubitus",
    "date": "2026-12-20",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2130,6 +2224,7 @@
   {
    "id": "20261218-nyt-nvidia-lobbying",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2149,6 +2244,7 @@
   {
    "id": "20261218-neocloud-customer-vetting",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2168,6 +2264,7 @@
   {
    "id": "20261218-huawei-2m-chips",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -2187,6 +2284,7 @@
   {
    "id": "20261218-regional-cloud-lease-terms",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2206,6 +2304,7 @@
   {
    "id": "20261218-neocloud-setbacks",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2225,6 +2324,7 @@
   {
    "id": "20261218-sharon-ai-loan",
    "date": "2026-12-18",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2244,6 +2344,7 @@
   {
    "id": "20261217-wapo-h200-license-fast-track",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2263,6 +2364,7 @@
   {
    "id": "20261217-senate-calls-nvidia-board",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2282,6 +2384,7 @@
   {
    "id": "20261217-lutnick-127000-h200",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2301,6 +2404,7 @@
   {
    "id": "20261217-foxconn-ingrasys-chip-theft",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2320,6 +2424,7 @@
   {
    "id": "20261217-nvidia-12pct-rally",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "market",
    "nvidia": true,
    "title": {
@@ -2339,6 +2444,7 @@
   {
    "id": "20261217-anthropic-17b-nvidia",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2358,6 +2464,7 @@
   {
    "id": "20261217-spacex-broadcom-chip",
    "date": "2026-12-17",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
@@ -2377,6 +2484,7 @@
   {
    "id": "20261216-stolen-nvidia-chips-california",
    "date": "2026-12-16",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2396,6 +2504,7 @@
   {
    "id": "20261216-new-york-ag-subpoena",
    "date": "2026-12-16",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2415,6 +2524,7 @@
   {
    "id": "20261216-eu-court-runai",
    "date": "2026-12-16",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2434,6 +2544,7 @@
   {
    "id": "20261216-huang-ces-2027",
    "date": "2026-12-16",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -2453,6 +2564,7 @@
   {
    "id": "20261216-omantel-vera-rubin",
    "date": "2026-12-16",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2472,6 +2584,7 @@
   {
    "id": "20261215-strider-pla-procurement",
    "date": "2026-12-15",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2491,6 +2604,7 @@
   {
    "id": "20261215-nvidia-pauses-china-shipments",
    "date": "2026-12-15",
+   "added": "2026-12-29",
    "category": "policy",
    "nvidia": true,
    "title": {
@@ -2510,6 +2624,7 @@
   {
    "id": "20261215-nemotron-decision",
    "date": "2026-12-15",
+   "added": "2026-12-29",
    "category": "products",
    "nvidia": true,
    "title": {
@@ -2529,6 +2644,7 @@
   {
    "id": "20261214-perplexity-35b",
    "date": "2026-12-14",
+   "added": "2026-12-29",
    "category": "deals",
    "nvidia": true,
    "title": {
@@ -2548,6 +2664,7 @@
   {
    "id": "20261214-china-spend-domestic-chips",
    "date": "2026-12-14",
+   "added": "2026-12-29",
    "category": "chips",
    "nvidia": true,
    "title": {
