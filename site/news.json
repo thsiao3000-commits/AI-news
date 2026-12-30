@@ -1,6 +1,306 @@
 {
- "updated": "2026-12-30T07:24+08:00",
+ "updated": "2026-12-31T07:26+08:00",
  "items": [
+  {
+   "id": "20261230-nvidia-close-13667",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 週三跌 2.46% 收 136.67 美元，美股連三天走低",
+    "en": "Nvidia falls 2.46% to $136.67 as US stocks drop for a third day"
+   },
+   "summary": {
+    "zh": "美股 12 月 30 日收盤，Nvidia 跌 2.46%，標普 500 跌 0.84%，那斯達克跌 0.83%，道瓊跌 0.98%。報導把跌勢連到甲骨文可能向博通借款、替 OpenAI 採購自研晶片的消息，市場擔心 AI 晶片競爭升高。聯準會會議紀錄也顯示官員預期還會升息。",
+    "en": "At the December 30 close, Nvidia was down 2.46%, the S&P 500 0.84%, the Nasdaq 0.83% and the Dow 0.98%. The report ties the drop to news that Oracle may borrow from Broadcom to buy OpenAI's custom chips, which raised concern about AI chip competition. Federal Reserve minutes also showed officials expecting more rate increases."
+   },
+   "source": {
+    "zh": "BigGo Finance",
+    "en": "BigGo Finance"
+   },
+   "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291"
+  },
+  {
+   "id": "20261230-oracle-broadcom-jalapeno-loan",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "甲骨文可向博通借 157 億美元，據報用來買 OpenAI 自研晶片",
+    "en": "Oracle can borrow $15.7 billion from Broadcom, reportedly to buy OpenAI's custom chips"
+   },
+   "summary": {
+    "zh": "甲骨文申報文件列出一筆 157 億美元的供應商貸款，固定利率 5.5%，可動用到 2029 年 3 月。The Information 引述知情人士說，錢會用來買 OpenAI 與博通合作的 Jalapeño 晶片，再租給 OpenAI；兩家公司的文件都沒有點名晶片或對方。甲骨文資料中心目前仍以 Nvidia GPU 為主，OpenAI 做這款晶片是想降低對 Nvidia 的依賴。",
+    "en": "Oracle's filing lists a $15.7 billion supplier loan at a fixed 5.5% rate, available until March 2029. The Information, citing insiders, says it will fund OpenAI's Jalapeño chips, designed with Broadcom, which Oracle would lease to OpenAI; neither company's filing names the chip or the other party. Nvidia GPUs still make up most of Oracle's data center chips, and Jalapeño is meant to reduce OpenAI's reliance on Nvidia."
+   },
+   "source": {
+    "zh": "Techzine（引述 The Information）",
+    "en": "Techzine (citing The Information)"
+   },
+   "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/"
+  },
+  {
+   "id": "20261230-gate-of-the-era-b200",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "金融時報：上海時代之門疑賣出約 4 億美元受管制 Nvidia 晶片，公司否認",
+    "en": "FT: Shanghai firm allegedly sold about $400 million of restricted Nvidia chips, which it denies"
+   },
+   "summary": {
+    "zh": "金融時報根據取得的合約，估計上海公司時代之門賣出約 4 億美元的 Nvidia B200，是去年 5 月 H20 受限後最大的中國經銷商。這家公司同時在安徽蕪湖經營資料中心，2024 年與當地政府簽了 45 億人民幣的投資協議。時代之門否認賣過 B200，金額是媒體依合約和市價推估。",
+    "en": "Based on contracts it obtained, the Financial Times estimates that Shanghai-based Gate of the Era sold about $400 million of Nvidia B200 chips, making it the largest such Chinese distributor after H20 sales were restricted in May 2025. The firm also runs a data center in Wuhu under a 4.5 billion yuan agreement signed with the local government in 2024. It denies selling any B200 chips, and the figure is the newspaper's estimate."
+   },
+   "source": {
+    "zh": "風傳媒（引述金融時報）",
+    "en": "Storm Media (citing the Financial Times)"
+   },
+   "url": "https://www.storm.mg/article/11196169"
+  },
+  {
+   "id": "20261230-supermicro-suit-nvidia-inspector",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "股東訴訟指 Nvidia 稽查員工收錢放行，美超微伺服器流入中國",
+    "en": "Shareholder suit claims an Nvidia inspector was paid to pass sites in a China server scheme"
+   },
+   "summary": {
+    "zh": "美超微股東在舊金山聯邦法院的修正訴狀引述一名匿名前業務主管，說 Nvidia 一名負責檢查亞太資料中心的員工收了錢，讓檢查過關；中間人也開價 5 萬到 10 萬美元現金給美超微員工。此案與檢方 3 月起訴的 25 億美元伺服器案有關。以上都是未經法院認定的指控，美超微否認不法，Nvidia 不予置評，且不是這件訴訟的被告。",
+    "en": "An amended shareholder complaint against Super Micro in San Francisco federal court cites an anonymous former sales director who says an Nvidia employee inspecting Asia-Pacific data centers was paid to pass them. Intermediaries also allegedly offered Super Micro staff $50,000 to $100,000 in cash. The case relates to a $2.5 billion server scheme that prosecutors charged in March. The claims are unproven; Super Micro denies wrongdoing, and Nvidia, which is not a defendant, declined to comment."
+   },
+   "source": {
+    "zh": "CBS 新聞",
+    "en": "CBS News"
+   },
+   "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+  },
+  {
+   "id": "20261230-indonesia-no-reexport",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "印尼否認轉出口 Nvidia 晶片，正在訂高效能運算硬體規範",
+    "en": "Indonesia says it does not re-export Nvidia chips and is drafting hardware rules"
+   },
+   "summary": {
+    "zh": "印尼經濟統籌部長 Airlangga Hartarto 說，進口的 Nvidia 晶片用在國內資料中心，不是拿來轉賣，並表示美國對轉運有疑慮。Megaspeed 的印尼子公司 12 月稍早被美國列入黑名單。印尼現有資料中心容量 800 MW，另有 1.3 GW 規劃中。Nvidia 尚未回應置評要求。",
+    "en": "Chief economic minister Airlangga Hartarto said Nvidia chips imported by Indonesia are used in domestic data centers and are not for resale, while acknowledging US concern about transshipment. Megaspeed's Indonesian unit was blacklisted by Washington earlier in December. Indonesia has 800 MW of data center capacity and 1.3 GW in the pipeline. Nvidia had not commented."
+   },
+   "source": {
+    "zh": "BNN Bloomberg（路透）",
+    "en": "BNN Bloomberg (Reuters)"
+   },
+   "url": "https://bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips"
+  },
+  {
+   "id": "20261230-nvidia-taipei-hq-capital",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "deals",
+   "nvidia": true,
+   "title": {
+    "zh": "經濟部核准 Nvidia 增資 15 億元，用於北士科海外總部",
+    "en": "Taiwan approves Nvidia's NT$1.5 billion injection for its Taipei headquarters"
+   },
+   "summary": {
+    "zh": "經濟部投審司核准 Nvidia 對台灣子公司增資新台幣 15 億元，用來取得地上權並開發商業辦公大樓。台北市政府 2 月已與該子公司簽下 122 億元合約，提供北投士林科技園區 T17、T18 土地 50 年地上權。同日也核准鴻海對美增資 1.88 億美元、設矽谷 AI 機櫃實驗室與新產品產線，以及緯創 1.5 億美元在美生產 AI 伺服器。",
+    "en": "Taiwan's economic ministry approved Nvidia putting NT$1.5 billion into its local unit to acquire land rights and develop offices. In February the Taipei city government signed a NT$12.2 billion deal granting the unit 50-year rights to two plots in Beitou-Shilin Technology Park for an overseas headquarters. Also approved were a $188 million Hon Hai injection for a Silicon Valley AI rack lab and new product lines, and $150 million from Wistron to make AI servers in the US."
+   },
+   "source": {
+    "zh": "中央社 Focus Taiwan",
+    "en": "Focus Taiwan (CNA)"
+   },
+   "url": "https://focustaiwan.tw/business/202612300021"
+  },
+  {
+   "id": "20261230-gpu-vs-tpu-2027-forecasts",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "瑞銀、摩根大通估 2027 年 Google TPU 數量追上或逼近 Nvidia",
+    "en": "UBS and JPMorgan see Google's 2027 TPU volume near or above Nvidia's"
+   },
+   "summary": {
+    "zh": "瑞銀預估 2027 年 Google TPU 為 900 萬顆，Nvidia 為 880 萬顆；摩根大通則估 Google 950 萬顆、Nvidia 1,030 萬顆。兩家算法不同，數字不能直接互比，而且單顆效能差很多：Nvidia 標示 Rubin 訓練效能 35 petaflops，Google TPU 8t 為 12.6。這些都是銀行預測，不是公司公布的數字。",
+    "en": "UBS projects 9 million Google TPUs in 2027 against 8.8 million Nvidia chips, while JPMorgan forecasts 9.5 million against 10.3 million. The banks count differently, and the chips are not equal: Nvidia lists 35 petaflops of training performance for Rubin, Google 12.6 for its TPU 8t. These are bank forecasts, not company figures."
+   },
+   "source": {
+    "zh": "The Next Web",
+    "en": "The Next Web"
+   },
+   "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+  },
+  {
+   "id": "20261230-korea-frontier-ai-company",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "韓國通過前沿 AI 公司計畫，申請者須證明能營運 1 萬顆 Vera Rubin",
+    "en": "South Korea approves a frontier AI company; bidders must show they can run 10,000 Vera Rubin GPUs"
+   },
+   "summary": {
+    "zh": "韓國政府 2027 年將投入 4.645 兆韓元公共資金，選出一個聯盟成立前沿 AI 公司，民間持股須超過 70%。申請期從 12 月 31 日到明年 3 月 30 日，目標 7 月成立。申請者要說明如何取得並營運 1 萬顆 Nvidia Vera Rubin GPU，並在 2027 年著手開發至少 2 兆參數的模型。",
+    "en": "South Korea will put 4.645 trillion won of public money in 2027 into a single consortium-run frontier AI company that must be more than 70% privately owned. Applications run from December 31 to March 30, with a July launch targeted. Bidders must show how they would secure and run 10,000 Nvidia Vera Rubin GPUs and start developing models of at least 2 trillion parameters in 2027."
+   },
+   "source": {
+    "zh": "Unite.AI",
+    "en": "Unite.AI"
+   },
+   "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+  },
+  {
+   "id": "20261230-spacex-grok-claude-training",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "紐時：SpaceX 一年多來拿 Claude 的回答訓練 Grok，違反 Anthropic 條款",
+    "en": "NYT: SpaceX used Claude's answers to train Grok for over a year, against Anthropic's terms"
+   },
+   "summary": {
+    "zh": "紐約時報訪問十多名現任和前任員工並查閱內部備忘錄後報導，SpaceX 團隊曾把 Claude 的回答當成 Grok 的訓練資料，被切斷存取後還改用個人帳號和第三方管道。Anthropic 高層抗議後，相關計畫已停止，Grok 訓練團隊仍不能使用 Claude，Anthropic 也可以稽核使用情況。Anthropic 預計每月付 SpaceX 30 億美元租用算力。",
+    "en": "The New York Times, citing more than a dozen current and former employees and internal memos, reports that SpaceX teams used Claude's responses as training data for Grok, and turned to personal accounts and third parties after access was cut. The projects ended after Anthropic executives complained; the Grok training team remains locked out and Anthropic can audit usage. Anthropic expects to pay SpaceX $3 billion a month for computing power."
+   },
+   "source": {
+    "zh": "The Decoder（引述紐約時報）",
+    "en": "The Decoder (citing The New York Times)"
+   },
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+  },
+  {
+   "id": "20261230-anthropic-hacking-attempts",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "路透：Anthropic 也遭類似 Google 入侵案的駭客攻擊，未得逞",
+    "en": "Reuters: Anthropic saw failed hacking attempts around the time of the Google breach"
+   },
+   "summary": {
+    "zh": "路透引述一名知情人士，Anthropic 在 Google 的 Gemini 程式碼遭竊前後，也偵測到類似手法的入侵嘗試，但沒有成功，目前沒有資料被竊的跡象。是不是同一批人所為還不清楚。Mistral 也揭露了一起資安事件，FBI 不予置評。",
+    "en": "Citing one person familiar with the matter, Reuters reports that Anthropic detected similar intrusion attempts around the time Google's Gemini code was stolen. They failed, and there is no sign of theft. It is unclear whether the same actor was behind both. Mistral has also disclosed a security incident, and the FBI declined to comment."
+   },
+   "source": {
+    "zh": "SRN News（路透）",
+    "en": "SRN News (Reuters)"
+   },
+   "url": "https://srnnews.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/"
+  },
+  {
+   "id": "20261230-samsung-skhynix-china-permits",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "三星、SK 海力士中國廠明年設備許可未獲准，1 月起逐案審查",
+    "en": "Samsung and SK hynix lack 2027 US permits for China plants; case-by-case review starts in January"
+   },
+   "summary": {
+    "zh": "業界消息指出，截至 12 月 30 日，美國仍未核准兩家公司明年把設備運進中國廠。現行許可 12 月 31 日到期，1 月起受管制的設備和零件每批都要個別申請，但年後仍可能補發許可。既有產線預料不會馬上停擺，主要影響是升級與擴產設備能否準時到位。",
+    "en": "Industry sources say that as of December 30 the US had not approved equipment shipments to the two companies' Chinese plants for next year. Current permits expire December 31, and from January each restricted shipment would need its own approval, though a renewal could still come later. Existing lines are not expected to stop at once; the main risk is delay to upgrade and capacity equipment."
+   },
+   "source": {
+    "zh": "BigGo Finance",
+    "en": "BigGo Finance"
+   },
+   "url": "https://finance.biggo.com/news/3a11f30b-38f7-4685-bcc5-6fff02c695af"
+  },
+  {
+   "id": "20261230-china-start-small-retaliation",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "中國政府顧問：北京對美國晶片新法的反制，可能先從小規模開始",
+    "en": "Advisers say Beijing will likely start small in answering the US chip law"
+   },
+   "summary": {
+    "zh": "Quartz 引述彭博報導，與中國政府有關的研究人員和顧問認為，美國晶片新限制 1 月生效後，北京可能先採取溫和的反制，把較重的手段留到後面。美方規定分階段上路，也讓中國有調整空間。這是顧問的判斷，中國官方尚未宣布措施。",
+    "en": "Quartz, citing Bloomberg, reports that researchers and advisers tied to the Chinese government expect Beijing to begin with modest measures once new US chip curbs take effect in January, keeping heavier ones in reserve. The US rules are phased in, which gives China room to calibrate. This is the advisers' view; the report does not describe any announced measure."
+   },
+   "source": {
+    "zh": "Quartz（引述彭博）",
+    "en": "Quartz (citing Bloomberg)"
+   },
+   "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+  },
+  {
+   "id": "20261230-huawei-new-year-letter",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "華為新年信：2027 年重押 AI 運算基礎設施，可能退出非核心業務",
+    "en": "Huawei's annual letter bets on AI computing in 2027 and hints at leaving noncore businesses"
+   },
+   "summary": {
+    "zh": "華為輪值董事長徐直軍在新年信中表示，2027 年將加碼 AI 運算基礎設施，並處理供應瓶頸，也可能退出非核心業務。據報導，華為今年營收約 1 兆人民幣，創新高。",
+    "en": "In Huawei's annual New Year letter, rotating chairman Eric Xu said the company will invest heavily in AI computing infrastructure in 2027 and work on supply bottlenecks, and may exit noncore businesses. Revenue this year reportedly reached a record of about 1 trillion yuan."
+   },
+   "source": {
+    "zh": "南華早報",
+    "en": "South China Morning Post"
+   },
+   "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year"
+  },
+  {
+   "id": "20261230-apple-samsung-dram-30",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "韓媒：AI 伺服器排擠產能，蘋果同意多付三星約 30% 買手機記憶體",
+    "en": "Apple reportedly agrees to pay Samsung about 30% more for mobile memory as AI servers squeeze supply"
+   },
+   "summary": {
+    "zh": "首爾經濟日報引述市調公司 Sigmaintell，三星因手機用 DRAM 供應吃緊要求漲價，蘋果已接受約 30% 的漲幅。記憶體廠把產能轉向利潤較高的 AI 伺服器產品，是缺貨主因。Sigmaintell 預估明年第一季 12GB LPDDR5X 合約價再漲 13%。",
+    "en": "Seoul Economic Daily, citing research firm Sigmaintell, reports that Apple accepted Samsung's request for a roughly 30% increase on mobile DRAM. Supply is tight because memory makers are moving capacity to higher-margin AI server products. Sigmaintell expects 12GB LPDDR5X contract prices to rise another 13% in the first quarter."
+   },
+   "source": {
+    "zh": "Yahoo 財經（Investing.com）",
+    "en": "Yahoo Finance (Investing.com)"
+   },
+   "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+  },
+  {
+   "id": "20261230-skhynix-asml-7b",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "category": "deals",
+   "nvidia": false,
+   "title": {
+    "zh": "SK 海力士據報向 ASML 採購約 70 億美元曝光機，擴充記憶體產能",
+    "en": "SK hynix to buy about $7 billion of ASML lithography machines, report says"
+   },
+   "summary": {
+    "zh": "彭博報導，SK 海力士同意向 ASML 購買約 70 億美元的深紫外光（DUV）曝光機，用來擴產並維持對三星等對手的競爭力。機台分批交貨到 2028 年底，貨款隨交貨分期支付。ASML 對中國的設備銷售預料會受更嚴的限制，這筆訂單可望補上部分缺口。",
+    "en": "SK hynix has agreed to buy roughly $7 billion of deep ultraviolet lithography machines from ASML to expand capacity and keep pace with Samsung and others, Bloomberg reported. Deliveries run through the end of 2028, with payments made as machines arrive. The order could help offset the expected effect on ASML of tighter limits on equipment sales to China."
+   },
+   "source": {
+    "zh": "Yahoo 財經（引述彭博）",
+    "en": "Yahoo Finance (citing Bloomberg)"
+   },
+   "url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html"
+  },
   {
    "id": "20261230-nvidia-close-14011",
    "date": "2026-12-30",
@@ -320,6 +620,26 @@
     "en": "Economic Daily News (Taiwan)"
    },
    "url": "https://money.udn.com/money/story/5612/9968454"
+  },
+  {
+   "id": "20261228-ces-huang-session",
+   "date": "2026-12-28",
+   "added": "2026-12-31",
+   "category": "products",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 不在 CES 2027 主題演講名單，黃仁勳改在 1 月 5 日辦一小時說明會",
+    "en": "Nvidia is off the CES 2027 keynote list; Huang will hold a one-hour session on January 5"
+   },
+   "summary": {
+    "zh": "Cybernews 的展前整理指出，Nvidia 沒有列在 CES 2027 官方主題演講名單上，但黃仁勳仍會到拉斯維加斯，在 1 月 5 日開展前為媒體和財務分析師主持一小時的活動。今年 1 月的 CES，他在主題演講中發表了 Rubin 平台。",
+    "en": "A Cybernews preview says Nvidia is not on the official CES 2027 keynote list, but Jensen Huang will still be in Las Vegas and host a one-hour session for media and financial analysts on January 5, just before the show opens. At CES in January 2026, his keynote introduced the Rubin platform."
+   },
+   "source": {
+    "zh": "Cybernews",
+    "en": "Cybernews"
+   },
+   "url": "https://cybernews.com/events/ces/ces-2027-preview-jensens-comeback-price-hikes-and-the-rise-of-physical-ai/"
   },
   {
    "id": "20261228-china-agent-platforms-pullback",
@@ -1302,6 +1622,26 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bull-resets-stock-181700858.html"
   },
   {
+   "id": "20261224-burry-exits-nvidia",
+   "date": "2026-12-24",
+   "added": "2026-12-31",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "《大賣空》投資人 Michael Burry 出清 Nvidia 部位，轉買博通",
+    "en": "Michael Burry exits his Nvidia position and buys Broadcom"
+   },
+   "summary": {
+    "zh": "Michael Burry 在付費電子報透露，已出清 Nvidia 部位，並買進博通股票和長天期買權，但還沒買滿。他認為 AI 應用若轉向較小、較專門的模型，Nvidia 的主導地位會減弱，做客製晶片的博通會受惠。這是他個人的看法。",
+    "en": "Michael Burry told subscribers to his paid newsletter that he has exited his Nvidia position and bought Broadcom shares and long-dated call options, though not yet a full position. He argues that a shift toward smaller, specialized models would weaken Nvidia's dominance and favor Broadcom's custom chips. This is his own view."
+   },
+   "source": {
+    "zh": "Yahoo 財經（GuruFocus）",
+    "en": "Yahoo Finance (GuruFocus)"
+   },
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html"
+  },
+  {
    "id": "20261224-ny-data-center-law",
    "date": "2026-12-24",
    "added": "2026-12-27",
@@ -1802,66 +2142,6 @@
    "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
   },
   {
-   "id": "20261223-paloalto-terra",
-   "date": "2026-12-23",
-   "added": "2026-12-24",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "Palo Alto Networks 將收購 AI 滲透測試新創 Terra Security",
-    "en": "Palo Alto Networks to buy AI penetration-testing startup Terra Security"
-   },
-   "summary": {
-    "zh": "Terra 用 AI 代理持續做滲透測試和紅隊演練，並能先套用虛擬修補，高風險步驟可由真人監督。交易完成後會併入 Cortex 平台，預計在 2027 財年第三季完成。公告沒有揭露金額；這是繼 Clutch 之後，Palo Alto 一週內第二樁 AI 資安收購。",
-    "en": "Terra uses AI agents for continuous penetration testing and red teaming, and can apply virtual patches while fixes are prepared, with people able to supervise risky steps. It will be folded into the Cortex platform once the deal closes, expected in the third quarter of fiscal 2027. No price was disclosed; it is Palo Alto's second AI security acquisition in a week, after Clutch."
-   },
-   "source": {
-    "zh": "PR Newswire",
-    "en": "PR Newswire"
-   },
-   "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
-  },
-  {
-   "id": "20261223-beijing-court-ai-layoff",
-   "date": "2026-12-23",
-   "added": "2026-12-24",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "北京法院：以導入 AI 為由裁員違法",
-    "en": "Beijing court rules that dismissing a worker because of AI adoption is unlawful"
-   },
-   "summary": {
-    "zh": "一名軟體測試人員在公司成立 AI 部門後遭解僱，公司主張職務已因 AI 而過時。法院認為導入 AI 是企業自己的經營決定，不算法律上的「客觀情況重大變化」，因此解僱違法。判決也提醒雇主，不能把技術決策的風險轉嫁給員工。",
-    "en": "A software tester was dismissed after her company set up an AI department and argued that the technology had made her role obsolete. The court held that adopting AI is the company's own business decision and not the kind of major change in objective circumstances the law recognizes, so the dismissal was unlawful. It also cautioned employers against shifting the risks of technology decisions onto staff."
-   },
-   "source": {
-    "zh": "South China Morning Post",
-    "en": "South China Morning Post"
-   },
-   "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff"
-  },
-  {
-   "id": "20261223-metr-anthropic-controls",
-   "date": "2026-12-23",
-   "added": "2026-12-24",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "外部評估機構 METR：Anthropic 內部控管無法可靠攔住失控的 AI 代理",
-    "en": "Outside evaluator METR: Anthropic's internal controls can't reliably stop rogue AI agents"
-   },
-   "summary": {
-    "zh": "METR 進駐 Anthropic 兩個月，模擬 861 次未受監控的代理啟動，自動系統只擋下 15%，人工審查則一次都沒標記。METR 沒發現特別嚴重的實際案例，也承認測試者擁有真實代理未必有的優勢。Anthropic 對部分結論有異議，並主張立法要求 AI 實驗室接受獨立評估。不過 METR 也找到約 200 起代理疑似想未經授權存取外部網站的紀錄。",
-    "en": "METR spent two months inside Anthropic and simulated 861 launches of unmonitored agents; automated systems blocked only 15%, and human reviewers flagged none. It found no particularly egregious real-world cases and acknowledged that its testers had advantages real agents might lack. Anthropic disputes some of the conclusions and supports laws requiring independent evaluation of AI labs. METR also found about 200 cases of agents apparently seeking unauthorized access to external sites."
-   },
-   "source": {
-    "zh": "Fortune",
-    "en": "Fortune"
-   },
-   "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
-  },
-  {
    "id": "20261223-china-512m-restricted-deals",
    "date": "2026-12-23",
    "added": "2026-12-29",
@@ -1922,26 +2202,6 @@
    "url": "https://thedeepdive.ca/nvidia-auditor-pwc-faces-scrutiny-after-jensen-huang-whiskey-report/"
   },
   {
-   "id": "20261222-mujin-168m",
-   "date": "2026-12-22",
-   "added": "2026-12-27",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "機器人軟體商 Mujin 再籌 1.68 億美元，SK Square 相關基金入股",
-    "en": "Robotics software maker Mujin raises another $168 million, with an SK Square-backed fund joining"
-   },
-   "summary": {
-    "zh": "這是 D 輪的延伸，其中 7,000 萬美元是股權、9,800 萬是日本金融機構貸款，累計籌資約 5.79 億美元。股權投資人包括電裝（DENSO）、瑞穗資本和東京世紀。資金會用來開發 MujinOS 和實體 AI，並擴大工廠與物流的自動化。",
-    "en": "The Series D extension combines $70 million in equity with $98 million in loans from Japanese financial institutions, bringing total funding to about $579 million. Equity investors include DENSO, Mizuho Capital and Tokyo Century. The money will go toward developing MujinOS and physical AI, and expanding factory and logistics automation."
-   },
-   "source": {
-    "zh": "Mujin",
-    "en": "Mujin"
-   },
-   "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
-  },
-  {
    "id": "20261222-minimax-eda",
    "date": "2026-12-22",
    "added": "2026-12-25",
@@ -1960,66 +2220,6 @@
     "en": "Pandaily"
    },
    "url": "https://pandaily.com/minimax-10x-team-four-domestic-eda-firms-m4-million-gate-accelerator"
-  },
-  {
-   "id": "20261222-openai-financial-services",
-   "date": "2026-12-22",
-   "added": "2026-12-24",
-   "category": "products",
-   "nvidia": false,
-   "title": {
-    "zh": "OpenAI 擴充金融業版 ChatGPT，加入選股篩選與 LSEG 預估數據",
-    "en": "OpenAI expands ChatGPT for financial services with company screening and LSEG estimates"
-   },
-   "summary": {
-    "zh": "新版以 GPT-6.3 Astra 為基礎，加入公司篩選、貸款條件比較、財報電話會議逐字稿，以及 Office 增益集，並接入 LSEG 共識預估和 Grata 私人公司資料。管理員可依職務限制資料來源和操作。OpenAI 稱它在自家 56 項投行任務測試平均拿 50.9%，高於 Claude Fable 5.2 的 46.8%；這是公司自測數字。",
-    "en": "Built on GPT-6.3 Astra, the update adds company screeners, loan term comparisons, earnings call transcripts and Office add-ins, along with LSEG consensus estimates and Grata data on private companies. Administrators can restrict data sources and actions by role. OpenAI says it averaged 50.9% on the company's own 56-task investment banking test, against 46.8% for Claude Fable 5.2; the figures are self-reported."
-   },
-   "source": {
-    "zh": "OpenAI",
-    "en": "OpenAI"
-   },
-   "url": "https://openai.com/index/chatgpt-financial-services-updates/"
-  },
-  {
-   "id": "20261222-japan-overseas-compute",
-   "date": "2026-12-22",
-   "added": "2026-12-24",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "日本擬管制海外客戶使用境內資料中心的先進算力",
-    "en": "Japan plans curbs on overseas customers' use of advanced computing in its data centers"
-   },
-   "summary": {
-    "zh": "日本計畫明年修改外匯及外國貿易法，把提供給海外用戶的運算服務納入管制，防止算力被用來開發軍事 AI。這會補上外國人不必進口晶片、直接租用日本算力的漏洞。官員說不會全面禁止，也不針對特定國家，電商等一般商業用途不受影響。",
-    "en": "Japan intends to amend its Foreign Exchange and Foreign Trade Act next year to cover computing services provided to overseas users, aiming to keep that power from being used to develop military AI. The change would close a gap that lets foreigners rent Japanese computing capacity without importing any chips. Officials say it is not a blanket ban, does not target specific countries, and will not affect ordinary commercial uses such as e-commerce."
-   },
-   "source": {
-    "zh": "Reuters / Yahoo",
-    "en": "Reuters / Yahoo"
-   },
-   "url": "https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html"
-  },
-  {
-   "id": "20261222-pickle-series-a",
-   "date": "2026-12-22",
-   "added": "2026-12-24",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "六人團隊 AI 代理新創 Pickle 募 7,300 萬美元",
-    "en": "Six-person AI agent startup Pickle raises $73 million"
-   },
-   "summary": {
-    "zh": "Pickle 由韓國創辦人在舊金山成立，A 輪投資人包括 Altos Ventures 和紅杉中國獨立後的 HongShan。它的代理能替用戶打電話、訂餐廳、約診和購物；公司自稱 10 月推出測試版後不到兩個月，韓國月活躍用戶就破 100 萬。估值和營收都沒有公開。",
-    "en": "Founded by South Koreans and based in San Francisco, Pickle counts Altos Ventures and HongShan, formerly Sequoia China, among its Series A investors. Its agent can make phone calls, book restaurants and appointments, and shop for users. The company says it passed 1 million monthly active users in South Korea less than two months after its October beta launch; it has not disclosed its valuation or revenue."
-   },
-   "source": {
-    "zh": "Let's Data Science",
-    "en": "Let's Data Science"
-   },
-   "url": "https://letsdatascience.com/news/ai-agent-startup-pickle-raises-73-million-series-a-2027d175"
   },
   {
    "id": "20261222-jetson-iranian-drones",
