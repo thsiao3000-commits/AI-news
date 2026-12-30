@@ -32,6 +32,7 @@ article p{margin:0 0 10px;max-width:68ch}
 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
 .src{color:var(--sub);margin-inline-end:auto}
 .src a{font-weight:500}
+.src .when{display:block;font-size:13px}
 .btn{min-height:40px;min-width:44px;padding:0 13px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px "Noto Sans TC",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .btn.on{border-color:var(--acc);color:var(--acc)}
 .btn.fav.on{border-color:var(--star);color:var(--star)}

@@ -48,7 +48,7 @@ node -e "for (const i of require('./site/news.json').items) console.log(i.date, 
 ```
 
 - `id`：日期加英文代稱，全部小寫。已經上線的 id 不能改，讀者的已讀和收藏靠它對應。
-- `date`：原文的發布日期。
+- `date`：原文的發布日期，不是加入網站的日期。
 - `category`：`earnings` 財報與營收、`deals` 融資與併購、`products` 產品與合作、`chips` 晶片與算力、`policy` 政策法規（含訴訟、出口管制）、`market` 股價與評等。
 - `nvidia`：和 NVIDIA 有實質關係就是 `true`，中英文重點都要寫出是什麼關係。只是順帶提到就是 `false`。
 
@@ -63,9 +63,9 @@ git diff --stat
 
 `add` 會去掉重複、排好順序、更新時間，並刪掉過期的：一般新聞留 14 天、最多 60 則；NVIDIA 新聞留 60 天、不限則數，也不占那 60 則。資料有錯就完全不寫入，照訊息改 `new.json` 再跑一次。`git diff --stat` 應該只有 `site/news.json`。
 
-`add` 也會自動記下這天上架了哪些（`news.json` 的 `added`），頁面上方的「12 月 30 日新上架 12 則」就是從這裡算的，同一天更新好幾次會累加。不要手改；所以新聞一定要用 `npm run add` 加，不要直接貼進 `news.json`。日期標題後面的「共 N 則」是照原文發布日期算的，和上架則數不同。
+`add` 也會自動替每則寫上 `added`，也就是加入網站的日期（台北時間）。每則下方的「12 月 30 日加入本站」和頁面上方的「12 月 30 日新上架 12 則」都是從這裡來的，同一天更新好幾次會一起算。`new.json` 不要填 `added`，填了會被擋；所以新聞一定要用 `npm run add` 加，不要直接貼進 `news.json`。日期標題後面的「共 N 則」是照原文發布日期算的，和上架則數不同。
 
-要更正已經上線的新聞，直接改 `site/news.json` 那一則，id 不變，再跑 `npm run check`。真的要拿掉某一則時，`added` 裡若有它的 id 也要一起拿掉，檢查會提醒。
+要更正已經上線的新聞，直接改 `site/news.json` 那一則，id 不變，再跑 `npm run check`。`added` 也不要改。
 
 ## 5. 上線
 
