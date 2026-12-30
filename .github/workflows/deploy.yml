@@ -30,12 +30,6 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: npm test
       - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: shots
-          path: shots
-          retention-days: 1
-      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: test-results
