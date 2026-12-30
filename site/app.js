@@ -1,7 +1,7 @@
 {
 'use strict';
 /* 版本：改網站才要換，和 package.json、package-lock.json、version.json、index.html 的 ?v= 一致（檢查會擋）。只加新聞不用換 */
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const PAGE = 40;
 const CATS = { earnings: ['財報與營收', 'Earnings'], deals: ['融資與併購', 'Deals & funding'], products: ['產品與合作', 'Products'], chips: ['晶片與算力', 'Chips & compute'], policy: ['政策法規', 'Policy & law'], market: ['股價與評等', 'Stock & ratings'] };
 const star = f => `<svg viewBox="0 0 24 24" ${f ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2"'} aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>`;
@@ -12,7 +12,7 @@ const safeUrl = u => /^https:\/\//.test(String(u || '')) ? String(u) : '';
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 存不了就只在這次有效 */ } };
 
-let items = [], updated = '', failed = false, ready = false, shown = PAGE;
+let items = [], updated = '', added = null, failed = false, ready = false, shown = PAGE;
 const marks = load('ainews-marks', {});
 const ui = Object.assign({ cat: 'all', nv: false, hideRead: false }, load('ainews-ui', {}));
 if (location.hash === '#nvidia') ui.nv = true;
@@ -27,6 +27,7 @@ function fmtDay(d) {
   const w = new Date(y, m - 1, n);
   return _(`${m} 月 ${n} 日（週${'日一二三四五六'[w.getDay()]}）`, w.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }));
 }
+const fmtShort = d => { const [y, m, n] = d.split('-').map(Number); return _(`${m} 月 ${n} 日`, new Date(y, m - 1, n).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })); };
 function fmtStamp(s) { const m = /^(\d+)-(\d+)-(\d+)T(\d+:\d+)/.exec(s); return m ? `${m[1]}/${+m[2]}/${+m[3]} ${m[4]}` : s; }
 const inScope = i => !ui.nv || i.nvidia;
 const mk = i => marks[i.id] || {};
@@ -43,9 +44,16 @@ function chrome() {
   $('foot').textContent = _('每則重點由 AI 讀過原文後改寫，數字以原始報導為準。點標題或來源可開啟原文。已讀和收藏只存在這台裝置的瀏覽器。內容是新聞整理，不是投資建議。', 'Summaries are written by AI after reading the original article; the original report is authoritative. Tap a headline or source to open it. Read and saved marks stay in this browser. This is a news digest, not investment advice.');
   $('newtext').textContent = _('網站有新版本。', 'A new version of this site is available.'); $('renew').textContent = _('更新', 'Update');
 }
+/* 最近一次有新聞上架的那天加了幾則：add.mjs 寫在 news.json 的 added。日期寫明，隔天沒更新也不會看錯 */
+function addedLine() {
+  const ids = new Set(added?.ids), a = items.filter(i => ids.has(i.id)), nv = a.filter(i => i.nvidia).length;
+  $('added').hidden = !a.length; if (!a.length) return;
+  const d = esc(fmtShort(added.date));
+  $('added').innerHTML = _(`${d}新上架 <b>${a.length}</b> 則（NVIDIA ${nv} 則），依原文發布日期排列`, `<b>${a.length}</b> ${a.length === 1 ? 'story' : 'stories'} added ${d} (${nv} NVIDIA), listed by original publication date`);
+}
 function render() {
   chrome(); if (!ready) { if (failed) $('list').innerHTML = `<p class="empty">${_('新聞資料暫時讀不到，請稍後重新整理。', 'The news could not be loaded. Please refresh in a moment.')}</p>`; return; }
-  const scope = items.filter(inScope), nvN = items.filter(i => i.nvidia).length, n = {};
+  const scope = items.filter(inScope), nvN = items.filter(i => i.nvidia).length, n = {}; addedLine();
   let unread = 0, fav = 0;
   for (const i of scope) { n[i.category] = (n[i.category] || 0) + 1; if (mk(i).fav) fav++; if (!mk(i).read) unread++; }
   $('stats').innerHTML = [[scope.length, _(ui.nv ? '則 NVIDIA 新聞' : '則新聞', ui.nv ? 'NVIDIA stories' : 'stories')], [unread, _('則未讀', 'unread')], [fav, _('則收藏', 'saved')]].map(([a, b]) => `<div><b>${a}</b>${b}</div>`).join('');
@@ -56,9 +64,10 @@ function render() {
   $('hideRead').checked = !!ui.hideRead;
   const list = scope.filter(i => (ui.cat === 'all' || (ui.cat === 'fav' ? mk(i).fav : i.category === ui.cat)) && !(ui.hideRead && mk(i).read));
   if (!list.length) { $('list').innerHTML = `<p class="empty">${ui.cat === 'fav' ? _('還沒有收藏的新聞，按每則下方的「收藏」就會出現在這裡。', 'Nothing saved yet. Tap Save under a story to keep it here.') : _('這個篩選目前沒有新聞。', 'No stories match this filter.')}</p>`; return; }
+  const perDay = {}; for (const i of list) perDay[i.date] = (perDay[i.date] || 0) + 1; // 跟著目前的篩選算，包含還沒展開的
   let html = '', day = '';
   for (const i of list.slice(0, shown)) {
-    if (i.date !== day) { day = i.date; html += `<div class="day">${esc(fmtDay(day))}</div>`; }
+    if (i.date !== day) { day = i.date; const c = perDay[day]; html += `<div class="day">${esc(fmtDay(day))} <span>· ${_(`共 ${c} 則`, `${c} ${c === 1 ? 'story' : 'stories'}`)}</span></div>`; }
     const m = mk(i), u = safeUrl(i.url), t = esc(i.title[lang]), s = esc(i.source[lang]), a = x => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${x}</a>` : x;
     html += `<article class="${m.read ? 'read' : ''}" data-id="${esc(i.id)}">
       <span class="tag">${esc(catName(i.category))}</span>${i.nvidia ? '<span class="tag n">NVIDIA</span>' : ''}
@@ -96,7 +105,7 @@ async function news() {
     const r = await fetch('news.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw 0;
     const d = await r.json(); if (!Array.isArray(d.items)) throw 0;
     if (ready && d.updated === updated) return;
-    updated = d.updated || ''; items = d.items.filter(i => i && i.id && i.title && i.summary && i.source); ready = true; render();
+    updated = d.updated || ''; added = d.added && Array.isArray(d.added.ids) && /^\d{4}-\d{2}-\d{2}$/.test(d.added.date) ? d.added : null; items = d.items.filter(i => i && i.id && i.title && i.summary && i.source); ready = true; render();
   } catch { last = 0; if (!ready) { failed = true; render(); } }
 }
 /* 網站：有新版就自動換上，同一版最多試兩次，免得一直重新載入 */

@@ -1,5 +1,22 @@
 {
  "updated": "2026-12-30T07:24+08:00",
+ "added": {
+  "date": "2026-12-30",
+  "ids": [
+   "20261230-nvidia-close-14011",
+   "20261229-nvidia-customers-alternatives",
+   "20261229-lt-ltn-compute-gigawatt",
+   "20261229-tencent-enflame-2028",
+   "20261229-moore-threads-s6000",
+   "20261229-google-gemini-code-theft",
+   "20261229-house-ai-ceo-hearing",
+   "20261229-robbyant-series-a",
+   "20261229-tipsy-chat-1b",
+   "20261228-china-agent-platforms-pullback",
+   "20261228-skhynix-shbm-2027",
+   "20261223-senator-fbi-huang-devices"
+  ]
+ },
  "items": [
   {
    "id": "20261230-nvidia-close-14011",

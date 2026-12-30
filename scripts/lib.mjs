@@ -37,6 +37,12 @@ export function check(data, now = today()) {
   if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+08:00$/.test(data.updated || '')) errors.push('updated 要是台北時間，例如 2026-12-29T07:20+08:00');
   else if (data.updated.slice(0, 10) > now) errors.push('updated 在未來');
   if (data.items.length < 10) errors.push(`只有 ${data.items.length} 則，太少了，可能弄丟資料`);
+  const ad = data.added;
+  if (!ad || !Array.isArray(ad.ids) || !ad.ids.length || new Set(ad.ids).size !== ad.ids.length) errors.push('added 要是 {"date":…,"ids":[…]}，記錄最近一天上架的新聞，由 npm run add 自動寫');
+  else {
+    if (ad.date !== String(data.updated).slice(0, 10)) errors.push('added.date 要和 updated 同一天');
+    for (const id of ad.ids) if (!data.items.some(i => i?.id === id)) errors.push('added 裡的 ' + id + ' 不在新聞裡');
+  }
   const ids = new Set(), urls = new Map(); let last = '9999';
   for (const i of data.items) {
     errors.push(...checkItem(i, now));
@@ -61,6 +67,9 @@ export function merge(old, fresh, when = new Date()) {
   let n = 0; const age = i => day(now) - day(i.date);
   const sorted = [...add, ...old.items].sort((a, b) => b.date.localeCompare(a.date));
   const items = sorted.filter(i => i.nvidia ? age(i) <= KEEP.nvidiaDays : age(i) <= KEEP.days && ++n <= KEEP.max);
-  const data = { updated: stamp(when), items };
-  return { ...check(data, now), data, added: add.filter(i => items.includes(i)).map(i => i.id), skipped, removed: sorted.filter(i => !items.includes(i)).map(i => i.id) };
+  // 頁面上「幾月幾日新上架幾則」用的：同一天更新好幾次就累加，換一天重新算
+  const added = add.filter(i => items.includes(i)).map(i => i.id), before = old.added?.date === now ? old.added.ids.filter(id => items.some(i => i.id === id)) : [];
+  if (!added.length) return { errors: [], warnings: [], data: old, added, skipped, removed: [] };
+  const data = { updated: stamp(when), added: { date: now, ids: [...added, ...before] }, items };
+  return { ...check(data, now), data, added, skipped, removed: sorted.filter(i => !items.includes(i)).map(i => i.id) };
 }

@@ -7,7 +7,8 @@ header{background:var(--head);color:#fff}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 header .wrap{padding-top:30px;padding-bottom:22px}
 h1{font:700 clamp(32px,6vw,46px)/1.1 "Noto Serif TC",serif;margin:0 0 8px;letter-spacing:.02em}
-.meta{margin:0;font-size:15px;opacity:.92}
+.added{margin:0;font-size:15px;opacity:.95}
+.added b{font-size:17px}
 .stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px}
 .stats div{font-size:14px;opacity:.95}
 .stats b{display:block;font:700 28px/1.1 "Noto Serif TC",serif}
@@ -20,6 +21,7 @@ h1{font:700 clamp(32px,6vw,46px)/1.1 "Noto Serif TC",serif;margin:0 0 8px;letter
 .sync{font-size:13px}
 main .wrap{padding-top:8px;padding-bottom:48px}
 .day{font:700 15px "Noto Sans TC",sans-serif;color:var(--sub);margin:26px 0 6px}
+.day span{font-weight:500;white-space:nowrap}
 article{border-top:1px solid var(--line);padding:16px 0 18px}
 article.read h2,article.read p{color:var(--sub)}
 .tag{display:inline-block;font-size:13px;font-weight:500;color:var(--acc);background:var(--accbg);padding:2px 9px;border-radius:4px}
