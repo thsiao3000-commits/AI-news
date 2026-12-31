@@ -1,6 +1,306 @@
 {
- "updated": "2026-12-31T07:26+08:00",
+ "updated": "2027-01-01T07:24+08:00",
  "items": [
+  {
+   "id": "20270101-nvidia-samsung-electro-mechanics",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "category": "deals",
+   "nvidia": true,
+   "title": {
+    "zh": "韓媒：Nvidia 考慮投資三星電機 9 兆韓元，確保 AI 封裝基板供應",
+    "en": "Korean media: Nvidia weighs a 9 trillion won investment in Samsung Electro-Mechanics substrates"
+   },
+   "summary": {
+    "zh": "韓國經濟日報報導，Nvidia 考慮投資約 9 兆韓元（約 67.5 億美元），協助三星電機擴充 AI 晶片用的封裝基板產能，其中世宗廠約 7 兆、釜山廠約 2 兆韓元。雙方可能在 1 月簽約，新產能預計 2029 年量產。兩家公司都還沒有公開證實。",
+    "en": "The Korea Economic Daily reports that Nvidia is considering an investment of about 9 trillion won, or $6.75 billion, to help Samsung Electro-Mechanics expand packaging substrates for AI chips: about 7 trillion won for its Sejong plant and 2 trillion for Busan. A deal could be signed in January, with production targeted for 2029. Neither company has publicly confirmed it."
+   },
+   "source": {
+    "zh": "經濟日報（引述韓國經濟日報）",
+    "en": "Economic Daily News, Taiwan (citing Korea Economic Daily)"
+   },
+   "url": "https://money.udn.com/money/story/5599/9973992"
+  },
+  {
+   "id": "20261231-nvidia-close-13485",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 2026 年最後交易日跌 1.33%，收 134.85 美元",
+    "en": "Nvidia ends the last trading day of 2026 down 1.33% at $134.85"
+   },
+   "summary": {
+    "zh": "美股 12 月 31 日收盤，Nvidia 下跌 1.82 美元，收在 134.85 美元。同日標普 500 跌 0.90%，那斯達克跌 0.96%，道瓊跌 0.9% 到 49,520.78 點；AMD 跌 1.41%，英特爾跌 1.86%。",
+    "en": "Nvidia fell $1.82 to close at $134.85 on December 31. The S&P 500 lost 0.90%, the Nasdaq 0.96% and the Dow 0.9% to 49,520.78, while AMD dropped 1.41% and Intel 1.86%."
+   },
+   "source": {
+    "zh": "The Motley Fool",
+    "en": "The Motley Fool"
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+  },
+  {
+   "id": "20261231-nvidia-2026-down-28",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 2026 年股價跌約 28%，市值少 1.3 兆美元，2022 年以來最差",
+    "en": "Nvidia falls about 28% in 2026, losing $1.3 trillion in value in its worst year since 2022"
+   },
+   "summary": {
+    "zh": "Nvidia 市值從年初約 4.5 兆美元降到約 3.2 兆美元，10 月一度達 5.8 兆美元。跌幅集中在第四季，超過 41%，主因是執行長黃仁勳的公司治理風波、監管壓力，以及市場懷疑 AI 支出能否回本。同一年費城半導體指數漲約 31%，Nvidia 最近一季營收也成長超過一倍，達 1,158 億美元。",
+    "en": "Nvidia's market value went from about $4.5 trillion in January to about $3.2 trillion, after a $5.8 trillion peak in October. Most of the drop, over 41%, came in the fourth quarter amid a governance scandal around CEO Jensen Huang, regulatory pressure and doubts about returns on AI spending. The Philadelphia Semiconductor Index rose about 31% in the year, and Nvidia's latest quarterly revenue more than doubled to $115.8 billion."
+   },
+   "source": {
+    "zh": "Yahoo 財經（Investing.com）",
+    "en": "Yahoo Finance (Investing.com)"
+   },
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html"
+  },
+  {
+   "id": "20261231-chip-law-effective",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "美國晶片出口新法 1 月 1 日生效：禁止 Blackwell 銷往中國，罰款提高到 120 萬美元",
+    "en": "US chip export law takes effect January 1, barring Blackwell sales to China and raising fines to $1.2 million"
+   },
+   "summary": {
+    "zh": "川普沒有簽署，但《出口管制現代化法》仍自 1 月 1 日成為法律。商務部必須拒絕把先進 AI 晶片賣到中國等國家的申請，Nvidia 的 Blackwell 因此全面禁售，較舊的 H200 仍可申請許可。每次違規的罰款從約 37.4 萬美元提高到 120 萬美元，追訴期延長到十年，出口晶片一年內須具備位置驗證或其他防轉運機制。",
+    "en": "The Export Controls Modernization Act becomes law on January 1 without President Trump's signature. The Commerce Department must deny licenses for advanced AI chips to China and other countries of concern, which rules out Nvidia's Blackwell, while the older H200 remains eligible. Fines per violation rise from about $374,000 to $1.2 million, the limitations period doubles to ten years, and exported chips need location verification or similar safeguards within a year."
+   },
+   "source": {
+    "zh": "Chip Dispatch",
+    "en": "Chip Dispatch"
+   },
+   "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+  },
+  {
+   "id": "20261231-spacex-1-2m-blackwell",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "馬斯克稱 SpaceX 已有逾 120 萬顆 Nvidia Blackwell 上線，反駁 Epoch AI 估計",
+    "en": "Musk says SpaceX runs over 1.2 million Nvidia Blackwell chips, disputing Epoch AI's estimate"
+   },
+   "summary": {
+    "zh": "研究機構 Epoch AI 估計，SpaceX 在曼菲斯的 Colossus 2 算力約等於 147.5 萬顆 Nvidia H100，全球第一，比 OpenAI 的 Stargate 德州園區高約 45%。馬斯克回應說低估了，實際上線的 Blackwell 超過 120 萬顆，其中 100 萬顆是 GB300。這是他自己的說法，也可能把 Colossus 1 一起算進去。",
+    "en": "Epoch AI estimates SpaceX's Colossus 2 in Memphis at about 1.475 million Nvidia H100 equivalents, the largest in the world and about 45% above OpenAI's Stargate site in Texas. Elon Musk replied that the count is too low and that over 1.2 million Blackwell chips are operational, 1 million of them GB300s. That figure is his own claim and may include Colossus 1."
+   },
+   "source": {
+    "zh": "Yahoo 財經（TIKR）",
+    "en": "Yahoo Finance (TIKR)"
+   },
+   "url": "https://finance.yahoo.com/technology/ai/articles/epoch-ai-ranks-spacex-colossus-184534152.html"
+  },
+  {
+   "id": "20261231-nvidia-cds-130",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 五年期信用違約交換升到 130 個基點，一年前是 39",
+    "en": "Nvidia five-year credit default swaps reach 130 basis points, up from 39 a year ago"
+   },
+   "summary": {
+    "zh": "根據標普全球市場財智的數據，替 Nvidia 債務買五年違約保險的成本升到 130 個基點，2025 年底只有 39。Nvidia 最新季報列出的擔保上限為 1,180 億美元，其中最多 1,050 億美元與軟銀 SB Energy、OpenAI 關係企業的俄亥俄資料中心有關。公司表示，到目前為止沒有為擔保付過款。",
+    "en": "The cost of insuring Nvidia's debt for five years has risen to 130 basis points from 39 at the end of 2025, according to S&P Global Market Intelligence. Nvidia's latest filing lists maximum guarantees of $118 billion, up to $105 billion of it tied to an Ohio data center campus linked to SoftBank's SB Energy and an OpenAI affiliate. The company says it has made no payments on its guarantees so far."
+   },
+   "source": {
+    "zh": "Benzinga",
+    "en": "Benzinga"
+   },
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/64525811/whats-going-on-with-nvidia-stock-on-thursday-6"
+  },
+  {
+   "id": "20261231-openai-codex-code-upload",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "products",
+   "nvidia": false,
+   "title": {
+    "zh": "OpenAI 承認 Codex 桌面版有漏洞，關掉分析功能仍會上傳程式碼",
+    "en": "OpenAI confirms a Codex desktop bug sent local code even with analytics turned off"
+   },
+   "summary": {
+    "zh": "資安研究者發現，Codex 桌面版會把使用者電腦裡尚未提交的程式碼變更傳到 OpenAI，即使已關閉分析功能。OpenAI 的 Codex 主管證實，這是 6 月更新帶進來的錯誤，已停用該功能，伺服器也會丟棄這類資料。他說資料沒有被使用，使用者拒絕訓練的設定也有遵守。",
+    "en": "Security researchers found that the Codex desktop app sent uncommitted local code changes to OpenAI even when analytics was switched off. OpenAI's Codex lead confirmed that a bug shipped in June was the cause, and said the feature is disabled and servers now discard such data. He said the data went unused and that opt-outs from model training were respected."
+   },
+   "source": {
+    "zh": "MLQ.ai",
+    "en": "MLQ.ai"
+   },
+   "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+  },
+  {
+   "id": "20261231-anthropic-security-2027",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "Anthropic 執行長證實遭攻擊未失守，2027 年把資安列為第一優先",
+    "en": "Anthropic's CEO confirms failed attacks and makes security the top priority for 2027"
+   },
+   "summary": {
+    "zh": "Dario Amodei 在 X 上證實，Anthropic 這週遭到攻擊但沒有被入侵，並說能不能擋下也有運氣成分。公司近幾個月已把部分頂尖 AI 人才調去做資安，1 月會再加快。他主張整個產業應大幅增加資安投入，即使模型開發因此變慢，也支持立法把可用算力和資安標準綁在一起。",
+    "en": "Dario Amodei confirmed on X that Anthropic was attacked this week but not compromised, adding that luck plays a part. The company has moved some top AI staff into security in recent months and will speed that up in January. He urged the industry to spend far more on security even if model development slows, and backed laws tying available computing power to security standards."
+   },
+   "source": {
+    "zh": "BleepingComputer",
+    "en": "BleepingComputer"
+   },
+   "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+  },
+  {
+   "id": "20261231-xcel-hyperscaler-8b",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "deals",
+   "nvidia": false,
+   "title": {
+    "zh": "美國電力公司 Xcel 與大型雲端業者簽 20 年供電合約，將投資 80 億美元",
+    "en": "Xcel Energy signs a 20-year AI data center power deal and plans to invest $8 billion"
+   },
+   "summary": {
+    "zh": "Xcel Energy 申報文件揭露，已與一家未具名的大型雲端業者簽下 AI 資料中心供電合約，為期 20 年，新增投資約 80 億美元。新增發電容量約 4,400 MW，其中 3,000 MW 自建，1,400 MW 向外購電。合約和電廠預計 2027 年送主管機關審核。",
+    "en": "Xcel Energy disclosed in a filing that it signed a 20-year agreement to power an AI data center for an unnamed large cloud company, with about $8 billion of added investment. About 4,400 MW of new generation will support it, 3,000 MW company-owned and 1,400 MW purchased. Xcel expects to seek regulatory approval in 2027."
+   },
+   "source": {
+    "zh": "The Star（路透）",
+    "en": "The Star (Reuters)"
+   },
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion"
+  },
+  {
+   "id": "20261231-new-york-raise-act",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "紐約州 AI 安全法 1 月 1 日上路，重大事故須 72 小時內通報",
+    "en": "New York's AI safety law starts January 1 with 72-hour incident reporting"
+   },
+   "summary": {
+    "zh": "紐約州《RAISE 法》要求前沿模型開發商在推出新模型時公布透明度報告，並在 72 小時內通報重大安全事故；有立即人命危險的須在 24 小時內通報。年營收超過 5 億美元的大型業者還要公布安全框架。初次違規最高罰 100 萬美元，再犯每次最高 300 萬美元。州政府官員說，六大業者中四家已完成登記。",
+    "en": "New York's RAISE Act requires frontier model developers to publish transparency reports for new models and report critical safety incidents within 72 hours, or 24 hours when lives are at imminent risk. Developers with over $500 million in revenue must also publish a safety framework. Penalties run up to $1 million for a first violation and $3 million for later ones. A state official said four of the six biggest companies have registered."
+   },
+   "source": {
+    "zh": "Let's Data Science",
+    "en": "Let's Data Science"
+   },
+   "url": "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f"
+  },
+  {
+   "id": "20261231-china-npc-closes-ai-law",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "中國人大常委會閉幕，通過四項法案，AI 法草案不在其中",
+    "en": "China's legislature closes its session, passing four measures but not the draft AI law"
+   },
+   "summary": {
+    "zh": "中國全國人大常委會 12 月 31 日閉幕，表決通過金融法、新修訂的銀行業監督管理法、中國人民銀行法修正決定，以及國家消防救援人員法。這次會議首度審議的 AI 法草案沒有出現在新華社列出的通過名單，下一步時程也沒有說明。",
+    "en": "China's National People's Congress Standing Committee closed its session on December 31 after passing a financial law, a revised banking supervision law, amendments to the central bank law and a law on fire and rescue personnel. The draft AI law, which had its first reading at this session, is not on the list of passed measures reported by Xinhua, which gives no next step for it."
+   },
+   "source": {
+    "zh": "新華網",
+    "en": "Xinhua"
+   },
+   "url": "https://www.news.cn/politics/leaders/20261231/4a7712a286ec4998ba18a6ace8b723f3/c.html"
+  },
+  {
+   "id": "20261231-deepseek-telecom-scope",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "category": "products",
+   "nvidia": false,
+   "title": {
+    "zh": "DeepSeek 營業項目加入電信業務，傳在內蒙古蓋 1 GW 運算中心",
+    "en": "DeepSeek adds telecom services to its business scope amid reports of a 1 GW computing center"
+   },
+   "summary": {
+    "zh": "IT 時報查閱中國企業登記資料，DeepSeek 的營運公司 11 月 24 日把第一類、第二類加值電信業務加進營業項目，豆包的關係企業一週後也做了類似變更。變更登記不等於拿到執照，還要主管機關核准。據報 DeepSeek 正在內蒙古烏蘭察布推動約 1 GW 的運算中心，計畫部署至少 16 萬顆中國製 AI 晶片，這部分尚未證實。",
+    "en": "Company records checked by IT Times show that DeepSeek's operating company added category I and II value-added telecom services to its business scope on November 24, and a Doubao affiliate made a similar change a week later. A filing is not a license, which still needs regulatory approval. DeepSeek is also reported, without confirmation, to be developing a computing center of about 1 GW in Ulanqab, Inner Mongolia, with at least 160,000 Chinese-made AI chips."
+   },
+   "source": {
+    "zh": "36Kr（IT 時報）",
+    "en": "36Kr (IT Times)"
+   },
+   "url": "https://eu.36kr.com/en/p/4134692658783747"
+  },
+  {
+   "id": "20261230-sharonai-920m",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "category": "deals",
+   "nvidia": true,
+   "title": {
+    "zh": "Sharon AI 簽 9.2 億美元 GPU 合約，但因美國新規終止部分客戶",
+    "en": "Sharon AI signs a $920 million GPU deal after dropping customers under a new US rule"
+   },
+   "summary": {
+    "zh": "澳洲 AI 雲端業者 Sharon AI 與一家美國 AI 公司簽下 4.75 年、約 10.6 MW 的 GPU 算力合約，客戶須預付 25%。公司也說，因應美國商務部的暫行規定，已終止所有受影響的客戶關係，合約總額從 11 月的 96 億美元降到 89 億美元。這個數字不含與 Nvidia 的 72 MW 運算計畫可能帶來的額外銷售。",
+    "en": "Sharon AI signed a 4.75-year contract with a US AI company for about 10.6 MW of GPU capacity, with 25% paid upfront. It also said it ended all customer relationships affected by a US Commerce Department interim rule, and total contract value fell to $8.9 billion from $9.6 billion in November. That figure excludes possible extra sales under its 72 MW Nvidia compute program."
+   },
+   "source": {
+    "zh": "PR Newswire（Sharon AI 新聞稿）",
+    "en": "PR Newswire (Sharon AI release)"
+   },
+   "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html"
+  },
+  {
+   "id": "20261230-fbi-gemini-theft",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "金融時報：FBI 調查 Google Gemini 程式碼遭竊，模型權重是否外流仍不明",
+    "en": "FT: FBI is investigating the Gemini code theft; whether model weights were taken is unclear"
+   },
+   "summary": {
+    "zh": "金融時報引述知情人士，Google 已向 FBI 通報入侵事件並配合調查，FBI 不證實也不否認。該人士說，只靠被偷的程式碼很難重建模型。Google 的部落格和申報文件都沒有提到模型權重是否也被拿走，有學者呼籲公司講清楚。",
+    "en": "The Financial Times, citing a person familiar with the matter, reports that Google told the FBI about the intrusion and is cooperating; the FBI would neither confirm nor deny an investigation. The person said rebuilding the models from the stolen code would be hard. Google's blog post and filing do not say whether model weights were taken, and one academic has urged it to clarify."
+   },
+   "source": {
+    "zh": "The Next Web（引述金融時報）",
+    "en": "The Next Web (citing the Financial Times)"
+   },
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+  },
+  {
+   "id": "20261230-musk-responds-claude-grok",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "馬斯克回應 Grok 用 Claude 訓練：數量微不足道，停用是他下的決定",
+    "en": "Musk on Grok's use of Claude: the amount was negligible and he ordered the cutoff"
+   },
+   "summary": {
+    "zh": "針對紐約時報的報導，馬斯克在 X 上說，是他因「受污染的資料」爭議，親自短暫停用 SpaceX 和 Tesla 的 Anthropic 模型，幾天後就恢復。他沒有否認用過 Claude 的輸出，但說跟約 130 兆個訓練 token 相比微不足道。他也說 Tesla 上週已和 Anthropic 簽長期合約，兩家公司都還沒有宣布。",
+    "en": "Responding to a New York Times report, Elon Musk said on X that he personally paused SpaceX's and Tesla's use of Anthropic's models over \"tainted data\" and restored it within days. He did not deny that Claude's outputs were used, but called the amount negligible next to about 130 trillion training tokens. He also said Tesla signed a long-term Anthropic deal last week, which neither company has announced."
+   },
+   "source": {
+    "zh": "Stock Analysis",
+    "en": "Stock Analysis"
+   },
+   "url": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/"
+  },
   {
    "id": "20261230-nvidia-close-13667",
    "date": "2026-12-30",
@@ -1622,6 +1922,26 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bull-resets-stock-181700858.html"
   },
   {
+   "id": "20261224-openai-90b-compute-2027",
+   "date": "2026-12-24",
+   "added": "2027-01-01",
+   "category": "earnings",
+   "nvidia": false,
+   "title": {
+    "zh": "The Information：OpenAI 2027 年算力帳單至少 900 億美元，恐須加快上市",
+    "en": "The Information: OpenAI faces a compute bill of at least $90 billion in 2027, adding IPO pressure"
+   },
+   "summary": {
+    "zh": "The Information 根據公開合約、OpenAI 過去的預測和知情人士估算，OpenAI 2027 年算力支出至少 900 億美元，2028 年升到 1,200 億到 1,600 億美元。OpenAI 預期 2027 年營收約 1,050 億美元，最快可能春天上市，但日期未定。這不是公司公布的數字；OpenAI 說它有多種方式管理算力和成本。",
+    "en": "Using public contracts, past OpenAI forecasts and people familiar with its finances, The Information estimates that OpenAI's compute costs will reach at least $90 billion in 2027 and $120 billion to $160 billion in 2028. OpenAI expects about $105 billion in 2027 revenue and could list as early as spring, though no date is set. The figures are not official; OpenAI says it has several ways to manage capacity and costs."
+   },
+   "source": {
+    "zh": "The Next Web（引述 The Information）",
+    "en": "The Next Web (citing The Information)"
+   },
+   "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo"
+  },
+  {
    "id": "20261224-burry-exits-nvidia",
    "date": "2026-12-24",
    "added": "2026-12-31",
@@ -1882,66 +2202,6 @@
    "url": "https://www.lawcommentary.com/articles/nvidia-ceo-jensen-huang-fbi-device-seizure-chip-smuggling"
   },
   {
-   "id": "20261223-us-china-truce-extended",
-   "date": "2026-12-23",
-   "added": "2026-12-26",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "美中貿易休戰延長六個月到 2027 年 7 月 10 日",
-    "en": "US and China extend their trade truce by six months to July 10, 2027"
-   },
-   "summary": {
-    "zh": "美國財長貝森特和貿易代表葛里爾宣布延長，中國商務部隔天確認。中國會繼續暫緩稀土出口管制，美國也繼續暫停把出口限制擴及黑名單企業持股過半的公司。AI 晶片出口法案不在休戰範圍內，中國仍警告會反制，但還沒公布具體措施。",
-    "en": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension, and China's Commerce Ministry confirmed it the next day. China will keep its rare earth export controls on hold, while the US will keep suspending a rule that extends export curbs to companies at least 50% owned by blacklisted firms. The AI chip export bill is separate from the truce; China still warns of countermeasures but has not announced any specific steps."
-   },
-   "source": {
-    "zh": "Asia Times",
-    "en": "Asia Times"
-   },
-   "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
-  },
-  {
-   "id": "20261223-cohere-aleph-alpha-closed",
-   "date": "2026-12-23",
-   "added": "2026-12-26",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "Cohere 完成與德國 Aleph Alpha 合併，統一用 Cohere 品牌",
-    "en": "Cohere completes its combination with Germany's Aleph Alpha under the Cohere brand"
-   },
-   "summary": {
-    "zh": "合併案已取得所需的監管核准。Aleph Alpha 的 Ilhan Scheer 出任營運長，Samuel Weinbach 出任研究長，加拿大和德國都會保留為研發重鎮。新公司主打可在客戶自有機房或完全離線環境部署的「主權 AI」，並會加深與 Schwarz Digits、STACKIT 的合作。",
-    "en": "The deal has received all required regulatory approvals. Aleph Alpha's Ilhan Scheer becomes chief operating officer and Samuel Weinbach chief research officer, and both Canada and Germany will remain research centers. The combined company is focusing on \"sovereign AI\" that can run on customers' own premises or fully offline, and will deepen its work with Schwarz Digits and STACKIT."
-   },
-   "source": {
-    "zh": "Cohere",
-    "en": "Cohere"
-   },
-   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
-  },
-  {
-   "id": "20261223-newera-180mw-lease",
-   "date": "2026-12-23",
-   "added": "2026-12-26",
-   "category": "chips",
-   "nvidia": false,
-   "title": {
-    "zh": "New Era 簽下 52 億美元 AI 資料中心租約，租期 15 年",
-    "en": "New Era signs a 15-year AI data center lease worth $5.2 billion"
-   },
-   "summary": {
-    "zh": "租客是一家未具名的 AI 公司，租下德州園區第一期全部 180 百萬瓦，平均年租約 3.48 億美元，用不用滿都要付。若兩次續約都執行，總額約 102 億美元。場地預計 2027 年 9 月交付，但麥格理最多 2 億美元的融資仍須核准。",
-    "en": "An unnamed AI company is leasing all 180 megawatts of the first phase of New Era's Texas campus, paying an average of $348 million a year whether or not it uses the full capacity. If both extension options are exercised, the total would reach about $10.2 billion. The site is due to be handed over in September 2027, but up to $200 million in Macquarie financing still needs the lender's approval."
-   },
-   "source": {
-    "zh": "Morningstar（公司新聞稿）",
-    "en": "Morningstar (company press release)"
-   },
-   "url": "https://www.morningstar.com/news/globe-newswire/9901234/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company"
-  },
-  {
    "id": "20261223-spacex-nvidia-250b",
    "date": "2026-12-23",
    "added": "2026-12-25",
@@ -1960,66 +2220,6 @@
     "en": "Yahoo Finance (Gadget Review, citing The New York Times)"
    },
    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-buy-250-174430370.html"
-  },
-  {
-   "id": "20261223-china-rare-earth-retaliation",
-   "date": "2026-12-23",
-   "added": "2026-12-25",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "路透：中國考慮擴大稀土出口限制，反制美國晶片法案",
-    "en": "Reuters: China weighs wider rare earth export curbs in response to the US chip bill"
-   },
-   "summary": {
-    "zh": "兩位消息人士說，選項包括全面禁止稀土出口；其中一位說，北京也考慮把管制延伸到含中國稀土的外國製晶片設備，目前無法確認北京是否已決定。中國 2024 年占全球磁鐵用精煉稀土的 91%。去年 10 月公布的更嚴規定因貿易休戰暫停，暫停期到 1 月 10 日為止，雙方正在談延長。",
-    "en": "Two sources said the options include a complete ban on rare earth exports, and one of them said Beijing is also considering extending controls to foreign-made chipmaking equipment that contains Chinese rare earths. Reuters could not establish whether a decision has been made. China produced 91% of the world's refined rare earths used in magnets in 2024. Stricter rules announced in October 2025 are suspended under the trade truce until January 10, and the two sides were discussing an extension."
-   },
-   "source": {
-    "zh": "Reuters（CP24 轉載）",
-    "en": "Reuters (via CP24)"
-   },
-   "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
-  },
-  {
-   "id": "20261223-altman-federal-ai-agency",
-   "date": "2026-12-23",
-   "added": "2026-12-25",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "Altman 提議設聯邦 AI 機構，替最強模型訂能力上限",
-    "en": "Altman proposes a federal AI agency that would cap the capabilities of the most powerful models"
-   },
-   "summary": {
-    "zh": "Altman 主張只監管少數開發最先進系統的公司，業者要先提出安全論證，才能突破共同的能力上限，機構也可以進場檢查。OpenAI 傾向全國統一規範，不希望各州各自立法，並說自己已主動大幅放慢能力進展。這只是提案，還不是法案。",
-    "en": "Altman wants oversight limited to the few companies building the most advanced systems. They would have to present a safety case before going beyond shared capability limits, and the agency could carry out inspections. OpenAI prefers one national framework to separate state laws and says it has voluntarily slowed its capability gains by a substantial amount. This is a proposal, not legislation."
-   },
-   "source": {
-    "zh": "Unite.AI",
-    "en": "Unite.AI"
-   },
-   "url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/"
-  },
-  {
-   "id": "20261223-doj-drops-colorado-ai",
-   "date": "2026-12-23",
-   "added": "2026-12-25",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "美司法部撤回對科羅拉多州 AI 法的訴訟，新版 1 月 1 日上路",
-    "en": "US Justice Department drops its case against Colorado's AI law; replacement takes effect January 1"
-   },
-   "summary": {
-    "zh": "原本的反歧視法已被州政府廢除，xAI 也在 12 月 18 日撤告，法院始終沒有就合憲性做出判決。新法涵蓋用於招聘和入學等決定的 AI，取消影響評估等義務，改為要求告知、說明、更正和人工複核。執法權只在州檢察長，規則 1 月 14 日生效後的前三個月不會執法。",
-    "en": "The original anti-discrimination law has been repealed by the state, and xAI withdrew its own suit on December 18, so no court ever ruled on whether it was constitutional. The new law covers AI used in decisions such as hiring and admissions, replacing duties like impact assessments with requirements for notice, explanation, correction and human review. Only the state attorney general can enforce it, and there will be no enforcement for the first three months after the rules take effect on January 14."
-   },
-   "source": {
-    "zh": "CASRAI",
-    "en": "CASRAI"
-   },
-   "url": "https://casrai.org/news/doj-drops-colorado-ai-law-case-2026"
   },
   {
    "id": "20261223-skhynix-sanjose-testbed",
@@ -2042,46 +2242,6 @@
    "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284469"
   },
   {
-   "id": "20261223-factory-composite",
-   "date": "2026-12-23",
-   "added": "2026-12-25",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "AI 寫程式新創 Factory 收購瀏覽器代理 Composite",
-    "en": "AI coding startup Factory acquires browser-agent maker Composite"
-   },
-   "summary": {
-    "zh": "Composite 的代理能在用戶現有的瀏覽器裡代做重複工作，適合沒有 API 的軟體。Factory 希望旗下代理 Droids 不只處理程式碼，也能操作整台電腦。價格沒有公布；Factory 上一輪估值 50 億美元，客戶包括 Nvidia、黑石和 T-Mobile。",
-    "en": "Composite's agent handles repetitive tasks inside a user's existing browser, which suits software that has no API. Factory wants its Droids agents to operate the whole computer rather than just code. The price was not disclosed; Factory was last valued at $5 billion and counts Nvidia, Blackstone and T-Mobile among its customers."
-   },
-   "source": {
-    "zh": "The Next Web",
-    "en": "The Next Web"
-   },
-   "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids"
-  },
-  {
-   "id": "20261223-grammarly-settlement",
-   "date": "2026-12-23",
-   "added": "2026-12-25",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "Grammarly 擅用名家姓名做 AI 評論，付最多 350 萬美元和解",
-    "en": "Grammarly to pay up to $3.5 million for using famous names in AI writing reviews without consent"
-   },
-   "summary": {
-    "zh": "Grammarly 的「專家審閱」功能未經同意，就以知名作家和記者的名義給寫作建議，紐時稱涉及約 27.9 萬名專家。母公司 Superhuman 同意付 300 萬到 350 萬美元，約是該功能收入的五倍，仍待法官核准。未來三年若再推類似功能，必須先取得同意並付費。",
-    "en": "Grammarly's Expert Review feature offered writing advice in the names of well-known authors and journalists without their permission; the New York Times says about 279,000 experts were involved. Parent company Superhuman agreed to pay $3 million to $3.5 million, roughly five times what the feature earned, pending a judge's approval. For the next three years, any similar feature would require consent and payment."
-   },
-   "source": {
-    "zh": "Engadget",
-    "en": "Engadget"
-   },
-   "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
-  },
-  {
    "id": "20261223-trump-chip-bill-noncommittal",
    "date": "2026-12-23",
    "added": "2026-12-24",
@@ -2100,26 +2260,6 @@
     "en": "Bloomberg / Business Standard"
    },
    "url": "https://www.business-standard.com/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
-  },
-  {
-   "id": "20261223-anthropic-two-day-drop",
-   "date": "2026-12-23",
-   "added": "2026-12-24",
-   "category": "earnings",
-   "nvidia": false,
-   "title": {
-    "zh": "Anthropic 兩天跌 11%，創上市以來最差表現",
-    "en": "Anthropic falls 11% in two days, its worst run since going public"
-   },
-   "summary": {
-    "zh": "Anthropic 週二再跌 7.2%，收在 137.85 美元，市值約 1.84 兆美元，但仍比 83 美元的上市價高 66%。原因之一是資金在納入那斯達克 100 前搶買、納入後賣出，而市場上流通的股份只有約一成。1 月 5 日起，早期股東最多可再賣出 3.03 億股。",
-    "en": "Anthropic dropped another 7.2% on Tuesday to close at $137.85, for a market value of about $1.84 trillion, though it remains 66% above its $83 IPO price. One reason is that investors bought ahead of its entry into the Nasdaq 100 and sold afterwards, with only about 10% of shares trading publicly. From January 5, early holders can sell up to 303 million more shares."
-   },
-   "source": {
-    "zh": "The Next Web",
-    "en": "The Next Web"
-   },
-   "url": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai"
   },
   {
    "id": "20261223-nvidia-70bn-investments",
@@ -2880,6 +3020,26 @@
     "en": "KrASIA (Nikkei Asia)"
    },
    "url": "https://kr-asia.com/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+  },
+  {
+   "id": "20261211-nvidia-open-weight-lobbying",
+   "date": "2026-12-11",
+   "added": "2027-01-01",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "Politico：Nvidia 與微軟私下串連科技業，反對限制開放權重 AI 模型",
+    "en": "Politico: Nvidia and Microsoft organize tech lobbyists against limits on open-weight AI models"
+   },
+   "summary": {
+    "zh": "Politico 報導，Nvidia 和微軟的遊說主管 9 月底帶領數十名科技業說客開會，討論如何因應國會、各州和白宮可能限制開放權重模型的作法，擔心強制「緊急關閉」機制等於變相禁令。據報 Meta、亞馬遜、SpaceX、AMD 等公司也有代表參加，Google 和 OpenAI 不在邀請名單。相關公司當時都沒有立即回應。",
+    "en": "Politico reports that lobbying chiefs from Nvidia and Microsoft led a late-September call with dozens of tech lobbyists on possible limits to open-weight models by Congress, states and the White House, fearing that mandatory kill switches would amount to a ban. Meta, Amazon, SpaceX and AMD reportedly took part, while Google and OpenAI were not invited. The companies did not immediately comment."
+   },
+   "source": {
+    "zh": "Yahoo 財經（Benzinga，引述 Politico）",
+    "en": "Yahoo Finance (Benzinga, citing Politico)"
+   },
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-095938156.html"
   }
  ]
 }
