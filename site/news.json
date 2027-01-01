@@ -1,6 +1,126 @@
 {
- "updated": "2027-01-01T07:24+08:00",
+ "updated": "2027-01-02T07:23+08:00",
  "items": [
+  {
+   "id": "20270102-nvidia-analysts-2027",
+   "date": "2027-01-02",
+   "added": "2027-01-02",
+   "category": "market",
+   "nvidia": true,
+   "title": {
+    "zh": "FactSet：78% 分析師仍看好 Nvidia，平均目標價 223.88 美元",
+    "en": "FactSet: 78% of analysts remain bullish on Nvidia, with an average target of $223.88"
+   },
+   "summary": {
+    "zh": "FactSet 統計 72 位追蹤 Nvidia 的分析師，56 位看好、2 位看壞，平均目標價 223.88 美元；股價 2026 年底收在 134.85 美元，全年跌 27.7%。Argent Capital 經理人 Jed Ellerbroek 點出兩個風險：大客戶自研晶片，尤其是 Google TPU；以及川普介入人事、國會檢視晶片出口帶來的政治壓力。目標價只是分析師的預估。",
+    "en": "Of 72 analysts tracked by FactSet, 56 are bullish on Nvidia and two are bearish, with an average price target of $223.88. The stock ended 2026 at $134.85, down 27.7% for the year. Jed Ellerbroek of Argent Capital named two risks: large customers building their own chips, above all Google's TPU, and political pressure from Trump's role in personnel decisions and congressional review of chip exports. Targets are analyst estimates only."
+   },
+   "source": {
+    "zh": "經濟日報",
+    "en": "Economic Daily News, Taiwan"
+   },
+   "url": "https://money.udn.com/money/story/123398/9975452"
+  },
+  {
+   "id": "20270102-china-mofcom-chip-law",
+   "date": "2027-01-02",
+   "added": "2027-01-02",
+   "category": "policy",
+   "nvidia": false,
+   "title": {
+    "zh": "美國晶片出口法生效，中國商務部稱將在適當時候反制，尚未公布措施",
+    "en": "US chip export law takes effect; China says it will retaliate at an appropriate time"
+   },
+   "summary": {
+    "zh": "美國《出口管制現代化法》生效後，中國商務部批評這是單邊主義和保護主義，表示會在適當時候反制，但到 1 月 2 日還沒有公布具體措施或時間。分析師預期中國會分階段針對供應鏈和關鍵礦物出手，而不是全面反擊。部分條文要等美國商務部訂出細則，並與盟國協商後才會施行。",
+    "en": "After the US Export Controls Modernization Act took effect, China's commerce ministry called it unilateral and protectionist and said it would retaliate at an appropriate time. As of January 2 it had announced no measures or dates. Analysts expect phased steps on supply chains and key minerals rather than a full counterattack. Some provisions await US Commerce Department rules and talks with allies."
+   },
+   "source": {
+    "zh": "韓國 JKN（財經日報）",
+    "en": "JKN (South Korea)"
+   },
+   "url": "https://news.jkn.co.kr/editions/english/post/1221084"
+  },
+  {
+   "id": "20270101-white-house-ai-auditors",
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "美國官員：簽署白宮 AI 協議的 Nvidia 等公司已聘外部安全稽核",
+    "en": "Official says signers of the White House AI accord, Nvidia included, have hired outside safety auditors"
+   },
+   "summary": {
+    "zh": "美國國家情報總監 Jay Clayton 說，白宮自願性 AI 協議的簽署公司已在 12 月 31 日期限前聘請獨立機構監督安全，並設立董事會層級的委員會。簽署者有 OpenAI、Anthropic、Meta、Google、SpaceX、Nvidia、亞馬遜和微軟。協議沒有約束力，也不要求公開稽核單位或結果；目前查不到 Nvidia 自己公布稽核單位的消息。",
+    "en": "US intelligence chief Jay Clayton said companies that signed the voluntary White House AI accord met a December 31 deadline to hire independent safety monitors and set up board-level committees. The signers are OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon and Microsoft. The accord is non-binding and does not require naming auditors or publishing findings; no auditor announcement from Nvidia itself was found."
+   },
+   "source": {
+    "zh": "AI Brief（引述 Semafor）",
+    "en": "AI Brief (citing Semafor)"
+   },
+   "url": "https://dailyaibrief.com/news/openai-anthropic-meta-outside-ai-safety-auditors-white-house-accord-oORgoJmW"
+  },
+  {
+   "id": "20270101-nvidia-megaspeed-partners",
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "紐時：Nvidia 把 Megaspeed 列黑名單卻沒通知夥伴，之後仍賣出近 8 億美元",
+    "en": "NYT: Nvidia blacklisted Megaspeed without warning partners, and nearly $800 million in sales followed"
+   },
+   "summary": {
+    "zh": "TipRanks 引述紐約時報報導，Nvidia 停止供貨給被控非法轉移晶片的新加坡公司 Megaspeed，卻沒有提醒還在賣 Nvidia 硬體給它的第三方夥伴，之後又有近 8 億美元的銷售。文章也指出，黃仁勳主張「賣晶片給中國能讓北京依賴美國硬體」，這個說法在國會已失去支持。Megaspeed 否認不法。",
+    "en": "TipRanks, citing The New York Times, says Nvidia blacklisted Megaspeed, a Singapore firm accused of illegal chip transfers, but did not warn third-party partners still selling Nvidia hardware to it, and nearly $800 million in sales followed. The article adds that Jensen Huang's argument that selling chips to China keeps Beijing reliant on US hardware has lost support in Congress. Megaspeed denies wrongdoing."
+   },
+   "source": {
+    "zh": "TipRanks（引述紐約時報）",
+    "en": "TipRanks (citing The New York Times)"
+   },
+   "url": "https://www.tipranks.com/news/nvidia-ceo-jensen-huang-faces-tougher-2027-as-u-s-china-chip-curbs-take-effect"
+  },
+  {
+   "id": "20270101-river-1-base",
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "category": "products",
+   "nvidia": true,
+   "title": {
+    "zh": "River AI 開放 2.66 兆參數模型，稱四人團隊用 2,304 顆 Nvidia 晶片練成",
+    "en": "River AI releases a 2.66 trillion parameter model it says four people trained on 2,304 Nvidia chips"
+   },
+   "summary": {
+    "zh": "River AI 由 xAI 共同創辦人 Igor Babuschkin 帶領，投資人包括 Nvidia，已募得 11 億美元。公司說四人團隊花約 60 天做出可免費下載的 River-1-Base，單次訓練以租用價估算約 750 萬美元，不含先前的小型測試。公司稱表現勝過 DeepSeek V4 Pro Base，但還沒有外部機構驗證，而且它是基礎模型，要再訓練才能對話。",
+    "en": "River AI, led by xAI co-founder Igor Babuschkin and backed by Nvidia among others, has raised $1.1 billion. It says four people took about 60 days to build River-1-Base, which is free to download, at an estimated $7.5 million in chip rental for one training run, excluding earlier tests. River claims it beats DeepSeek V4 Pro Base, but no outside group has confirmed that, and as a base model it needs more training before it can chat."
+   },
+   "source": {
+    "zh": "The Next Web",
+    "en": "The Next Web"
+   },
+   "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million"
+  },
+  {
+   "id": "20270101-korea-chip-exports-record",
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "category": "market",
+   "nvidia": false,
+   "title": {
+    "zh": "韓國 2026 年出口首破 1 兆美元，12 月晶片出口年增 258.5%",
+    "en": "South Korea's 2026 exports top $1 trillion for the first time as December chip exports jump 258.5%"
+   },
+   "summary": {
+    "zh": "韓國產業通商資源部的初步統計顯示，2026 年出口 1 兆 1,931 億美元，年增 68.2%，其中半導體 5,342 億美元，成長 208.1%。12 月出口 1,413 億美元創單月新高，晶片占 744.5 億美元；用於 AI 伺服器的固態硬碟也帶動電腦類出口成長 421.9%。",
+    "en": "Preliminary trade ministry data show South Korea exported $1,193.1 billion in 2026, up 68.2%, with semiconductors up 208.1% to $534.2 billion. December exports reached a monthly record of $141.3 billion, including $74.45 billion in chips. Computer exports rose 421.9% in the month, driven by solid-state drives for AI servers."
+   },
+   "source": {
+    "zh": "Trend & Ticker（韓國產業通商資源部數據）",
+    "en": "Trend & Ticker (South Korean trade ministry data)"
+   },
+   "url": "https://trendandticker.com/news/markets/semiconductors/2027-01-01/south-korea-december-exports-chips-74-billion-record"
+  },
   {
    "id": "20270101-nvidia-samsung-electro-mechanics",
    "date": "2027-01-01",
@@ -20,6 +140,86 @@
     "en": "Economic Daily News, Taiwan (citing Korea Economic Daily)"
    },
    "url": "https://money.udn.com/money/story/5599/9973992"
+  },
+  {
+   "id": "20261231-starcloud-fcc-88000",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 投資的 Starcloud 獲美國核准，可發射 8.8 萬顆太空資料中心衛星",
+    "en": "Nvidia-backed Starcloud wins US approval for 88,000 orbital data center satellites"
+   },
+   "summary": {
+    "zh": "美國聯邦通訊委員會核准 Starcloud 在低軌道部署 8.8 萬顆 AI 資料中心衛星，是繼 SpaceX 之後第二家獲准的公司。正式量產型衛星預計採用 Nvidia Blackwell GPU，第一批打算 2028 年用 SpaceX 星艦發射；依規定須在 2033 年底前開始部署、2040 年底前全部到位。天文學界擔心光害和無線電干擾，先前已表達反對。",
+    "en": "The US Federal Communications Commission approved Starcloud's plan for 88,000 AI data center satellites in low Earth orbit, the second such approval after SpaceX. The production satellites are expected to use Nvidia Blackwell GPUs, with first launches planned for 2028 on SpaceX's Starship. Deployment must begin by the end of 2033 and finish by the end of 2040. Astronomers object over light streaks and radio interference."
+   },
+   "source": {
+    "zh": "SiliconANGLE",
+    "en": "SiliconANGLE"
+   },
+   "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+  },
+  {
+   "id": "20261231-grok-5-beta",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "category": "products",
+   "nvidia": true,
+   "title": {
+    "zh": "SpaceX 推出 Grok 5 測試版，用 22 萬顆 Nvidia GPU 訓練 11 天",
+    "en": "SpaceX opens the Grok 5 beta, trained in 11 days on 220,000 Nvidia GPUs"
+   },
+   "summary": {
+    "zh": "SpaceX 的 AI 部門 SpaceXSI 推出 Grok 5 測試版，模型有 1.8 兆個參數，主打寫程式、工程和知識工作。第三方機構 Artificial Analysis 給它 60 分，比 Grok 4.7 高 25 分，仍落後 Claude Opus 5.6 的 65 分和 GPT-6.3 Astra 的 61 分。API 標準價為每百萬輸入 token 2 美元、輸出 6 美元，測試期間半價。",
+    "en": "SpaceX's AI unit, SpaceXSI, launched a beta of Grok 5, a model with 1.8 trillion parameters aimed at coding, engineering and knowledge work. Independent tester Artificial Analysis scored it 60, up 25 points from Grok 4.7 but behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Standard API pricing is $2 per million input tokens and $6 per million output tokens, half off during the beta."
+   },
+   "source": {
+    "zh": "SiliconANGLE",
+    "en": "SiliconANGLE"
+   },
+   "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+  },
+  {
+   "id": "20261231-broadcom-137bn-financing",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "category": "earnings",
+   "nvidia": false,
+   "title": {
+    "zh": "博通對客戶的融資承諾最高達 1,370 億美元，近九成集中在一家",
+    "en": "Broadcom's customer financing commitments reach up to $137 billion, nearly 90% tied to one customer"
+   },
+   "summary": {
+    "zh": "報導整理博通年報，它對客戶的融資支持上限達 1,370 億美元，包括最高 157 億美元的 AI 機櫃貸款，以及最多 720 億美元的機櫃租賃殘值擔保，目前實際曝險為 15 億美元。貸款到 11 月 1 日還沒有動用。博通前五大客戶占 2026 年度營收約一半，其中一家占應收帳款約 68%。",
+    "en": "A review of Broadcom's annual report puts its customer financing support at up to $137 billion. That includes up to $15.7 billion in loans for AI racks, undrawn as of November 1, and residual-value guarantees on rack leases capped at $72 billion, with current exposure of $1.5 billion. Its top five customers made up about half of fiscal 2026 revenue, and one accounted for about 68% of receivables."
+   },
+   "source": {
+    "zh": "Crypto Briefing（引述 ZeroHedge）",
+    "en": "Crypto Briefing (citing ZeroHedge)"
+   },
+   "url": "https://cryptobriefing.com/broadcom-137-billion-customer-financing/"
+  },
+  {
+   "id": "20261231-dsp-shortage-2028",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "TrendForce：AI 資料中心光通訊晶片缺貨，部分訂單要等到 2028 年底",
+    "en": "TrendForce: some orders for a key AI data center optical chip may not arrive until late 2028"
+   },
+   "summary": {
+    "zh": "負責整理光纖訊號的 DSP 晶片供不應求，最先進的規格只有博通和 Marvell 能穩定供應，客戶已要等一年以上。TrendForce 估計，現在下單的部分公司可能要到 2028 年底才拿得到。兩家都仰賴台積電產能；光模組廠 Applied Optoelectronics 說，手上約 4.5 億美元的 1.6T 訂單，第四季只能交出 5,000 萬到 7,000 萬美元。",
+    "en": "Digital signal processors that clean up fiber-optic signals are in short supply, and only Broadcom and Marvell can reliably provide the most advanced ones. Customers already wait more than a year, and TrendForce says some ordering now may not get chips until the end of 2028. Both firms depend on TSMC capacity. Module maker Applied Optoelectronics said it could deliver only $50 million to $70 million of about $450 million in 1.6T orders in the fourth quarter."
+   },
+   "source": {
+    "zh": "Yahoo 財經（Benzinga）",
+    "en": "Yahoo Finance (Benzinga)"
+   },
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html"
   },
   {
    "id": "20261231-nvidia-close-13485",
@@ -620,6 +820,46 @@
     "en": "Anue cnyes (Taiwan)"
    },
    "url": "https://news.cnyes.com/news/id/6708224"
+  },
+  {
+   "id": "20261229-megaspeed-alibaba-820m",
+   "date": "2026-12-29",
+   "added": "2027-01-02",
+   "category": "deals",
+   "nvidia": true,
+   "title": {
+    "zh": "紐時：Megaspeed 與阿里巴巴簽 8.2 億美元 Nvidia 伺服器合約",
+    "en": "NYT: Megaspeed landed an $820 million Alibaba deal after offering Nvidia servers"
+   },
+   "summary": {
+    "zh": "紐約時報調查，Megaspeed 曾向阿里巴巴的新加坡雲端業務提供 1,500 台 Nvidia 伺服器，之後雙方達成 8.2 億美元的交易。Megaspeed 成立約兩年半就成為 Nvidia 在東南亞最大的客戶，馬來西亞子公司到 2024 年 9 月已收到價值超過 11 億美元的伺服器。報導沒有認定違反出口管制，但讓 Nvidia 的客戶審查再受檢視。",
+    "en": "A New York Times investigation found that Megaspeed offered 1,500 Nvidia servers to Alibaba's Singapore cloud business and an $820 million deal followed. Megaspeed became Nvidia's largest Southeast Asian customer within about two and a half years, and its Malaysian unit had received over $1.1 billion in servers by September 2024. The report does not establish that export rules were broken, but adds scrutiny of Nvidia's customer checks."
+   },
+   "source": {
+    "zh": "Crypto Briefing（引述紐約時報）",
+    "en": "Crypto Briefing (citing The New York Times)"
+   },
+   "url": "https://cryptobriefing.com/nvidia-jensen-huang-megaspeed-alibaba-deal"
+  },
+  {
+   "id": "20261229-tsmc-80bn-capex",
+   "date": "2026-12-29",
+   "added": "2027-01-02",
+   "category": "chips",
+   "nvidia": false,
+   "title": {
+    "zh": "工商時報：台積電 2027 年資本支出傳達 800 億美元，將創新高",
+    "en": "Report: TSMC considers a record $80 billion in capital spending for 2027"
+   },
+   "summary": {
+    "zh": "Chip Dispatch 引述工商時報，台積電考慮把 2027 年資本支出提高到約 800 億美元，比市場預估的 2026 年 577 億美元多約 38.6%，不少經費會用在亞利桑那和德州兩座新廠。台積電沒有證實這個數字，下一次法說會在 1 月 14 日。",
+    "en": "Chip Dispatch, citing Taiwan's Commercial Times, says TSMC is considering about $80 billion in capital spending for 2027, roughly 38.6% above the $57.7 billion expected for 2026, with much of it for new fabs in Arizona and Texas. TSMC has not confirmed the figure. Its next earnings call is January 14."
+   },
+   "source": {
+    "zh": "Chip Dispatch（引述工商時報）",
+    "en": "Chip Dispatch (citing Commercial Times)"
+   },
+   "url": "https://chipdispatch.com/articles/tsmc-weighs-record-80-billion-capex-year-as-ai-demand-stretches-fabs"
   },
   {
    "id": "20261229-nvidia-customers-alternatives",
@@ -2022,66 +2262,6 @@
    "url": "https://tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
   },
   {
-   "id": "20261224-openai-sound-generation",
-   "date": "2026-12-24",
-   "added": "2026-12-27",
-   "category": "products",
-   "nvidia": false,
-   "title": {
-    "zh": "OpenAI 在 ChatGPT 和 Codex 加入聲音生成",
-    "en": "OpenAI adds sound generation to ChatGPT and Codex"
-   },
-   "summary": {
-    "zh": "所有付費方案都能在網頁和桌面版生成立體聲音效、環境音、純音樂和語音，並可疊加多軌。公告說搭配 GPT-6.3 Astra 效果最好，能把聲音對準畫面時間點。上線初期有用戶反映 Codex 原本的 MIDI 作曲功能被擋，25 日起有用戶回報已恢復，但頁面上沒有官方說明。",
-    "en": "Every paid plan can now generate stereo sound effects, ambience, instrumental music and speech on web and desktop, and layer multiple tracks. The announcement says results are strongest with GPT-6.3 Astra, which can sync sounds to on-screen moments. Early on, some users said their existing MIDI composition workflows in Codex were being blocked; by December 25 users were reporting that it worked again."
-   },
-   "source": {
-    "zh": "OpenAI 開發者社群",
-    "en": "OpenAI Developer Community"
-   },
-   "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
-  },
-  {
-   "id": "20261224-meta-entrepreneur-filing",
-   "date": "2026-12-24",
-   "added": "2026-12-27",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "訴訟文件：Meta 員工早知 AI 回答會搶走媒體流量",
-    "en": "Court filing: Meta staff knew AI answers would take traffic from publishers"
-   },
-   "summary": {
-    "zh": "Entrepreneur 雜誌控告 Meta 侵權，未遮蔽的文件引述員工訊息，承認公司用了媒體內容卻沒有分享收益。文件還說內部測試中只有 0.24% 的 Meta AI 回答附外部引用，並指控 Meta 抓了 71.5 萬頁內容訓練 Llama 4。這些是原告主張，法院尚未認定，報導也沒有 Meta 的回應。",
-    "en": "In Entrepreneur magazine's copyright suit against Meta, an unredacted filing quotes employee messages acknowledging that the company benefits from publishers' content without sharing the gains. It also says only 0.24% of Meta AI answers in an internal test included an external citation, and alleges Meta scraped 715,000 pages to train Llama 4. These are the plaintiff's claims, the court has not ruled on them, and the report carries no response from Meta."
-   },
-   "source": {
-    "zh": "MLQ.ai（轉述 The Verge）",
-    "en": "MLQ.ai (citing The Verge)"
-   },
-   "url": "https://mlq.ai/news/unredacted-filing-shows-meta-staff-warned-ai-answers-drive-traffic-away-from-publishers/"
-  },
-  {
-   "id": "20261224-dutch-court-meta-glasses",
-   "date": "2026-12-24",
-   "added": "2026-12-26",
-   "category": "policy",
-   "nvidia": false,
-   "title": {
-    "zh": "荷蘭法院命 Meta 立即停售 AI 智慧眼鏡",
-    "en": "Dutch court orders Meta to stop selling its AI smart glasses immediately"
-   },
-   "summary": {
-    "zh": "阿姆斯特丹法院認為眼鏡外型不顯眼、錄影指示燈也有問題，容易被用來偷拍，而且 Meta 沒說清楚處理個資的法律依據，違反 GDPR。Meta 也不得處理荷蘭居民的影像或拿來訓練 AI，1 月 18 日起違規每天罰 10 萬歐元，上限 1,000 萬。已售出的眼鏡不受影響，Meta 打算上訴。",
-    "en": "The Amsterdam court found that the glasses' discreet design and problems with the recording light make secret filming easier, and that Meta breached the GDPR by not explaining its legal basis for processing personal data. Meta is also barred from processing footage of people living in the Netherlands or using it to train AI, with fines of 100,000 euros a day from January 18, capped at 10 million euros. Glasses already sold are not affected, and Meta plans to appeal."
-   },
-   "source": {
-    "zh": "The Decoder",
-    "en": "The Decoder"
-   },
-   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
-  },
-  {
    "id": "20261224-trump-will-sign-chip-bill",
    "date": "2026-12-24",
    "added": "2026-12-25",
@@ -2100,46 +2280,6 @@
     "en": "Axios"
    },
    "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-  },
-  {
-   "id": "20261224-elephantech-series-f",
-   "date": "2026-12-24",
-   "added": "2026-12-25",
-   "category": "deals",
-   "nvidia": false,
-   "title": {
-    "zh": "日本 Elephantech 募 6,800 萬美元，轉攻 AI 伺服器電路板",
-    "en": "Japan's Elephantech raises $68 million and shifts its focus to AI server circuit boards"
-   },
-   "summary": {
-    "zh": "這家東京新創由 GLOBIS Capital Partners 領投，完成約 110 億日圓的 F 輪。它用噴墨印刷銅奈米材料製作電路板層間的細孔，降低訊號損耗；公司稱產品已在海外工廠量產，供美國晶片商的 AI 伺服器使用，但沒透露客戶。它也會退出軟性電路板業務，並在加州聖塔克拉拉設點。",
-    "en": "GLOBIS Capital Partners led the Tokyo startup's Series F round of about 11 billion yen. Elephantech uses inkjet-printed copper nanomaterial to form the tiny connections between circuit board layers, with the aim of reducing signal loss. It says its product is already being mass-produced at overseas factories for a US chipmaker's AI servers, without naming the customer. It will also exit flexible circuit boards and open an office in Santa Clara, California."
-   },
-   "source": {
-    "zh": "Ventureburn",
-    "en": "Ventureburn"
-   },
-   "url": "https://ventureburn.com/elephantech-raises-68-million-to-power-next-gen-ai-servers/"
-  },
-  {
-   "id": "20261224-skhynix-10b-fund",
-   "date": "2026-12-24",
-   "added": "2026-12-24",
-   "category": "chips",
-   "nvidia": false,
-   "title": {
-    "zh": "SK 海力士宣布 2027 年透過新基金投資 100 億美元於 AI 與半導體",
-    "en": "SK hynix to invest $10 billion in AI and semiconductors through a new fund in 2027"
-   },
-   "summary": {
-    "zh": "SK 海力士向監管機關申報，明年將以新設基金投資 100 億美元於 AI 和半導體，董事會週三已通過。資金按季以現金撥入，並由外部資產管理公司操作。公司表示股東回饋政策不變。",
-    "en": "SK hynix said in a regulatory filing that it will put $10 billion into AI and semiconductors next year through a newly created fund, a plan its board approved on Wednesday. The money will be paid in cash each quarter and run by an external asset manager. The company says its shareholder return policy is unchanged."
-   },
-   "source": {
-    "zh": "Reuters / Investing.com",
-    "en": "Reuters / Investing.com"
-   },
-   "url": "https://investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252"
   },
   {
    "id": "20261224-senator-nvidia-tax-breaks",
@@ -2440,6 +2580,26 @@
     "en": "Epoch AI"
    },
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  },
+  {
+   "id": "20261221-nvidia-board-letter-booker",
+   "date": "2026-12-21",
+   "added": "2027-01-02",
+   "category": "policy",
+   "nvidia": true,
+   "title": {
+    "zh": "Nvidia 董事會向國會說明為何找回黃仁勳，參議員再追問 17 題，1 月 3 日到期",
+    "en": "Nvidia's board explains Huang's return to Congress; a senator wants 17 more answers by January 3"
+   },
+   "summary": {
+    "zh": "Nvidia 董事會在 12 月 16 日寫給參議員布克的信中說，找不到明顯的接班人，也擔心公司沒有黃仁勳的前景，所以在他 11 月 11 日離職後，於 22 日投票讓他回任。董事期間曾與國家情報總監和財政部長談話，Nvidia 說談的不是復職。布克認為回答不完整，又提出 17 個問題，要求 1 月 3 日前回覆。",
+    "en": "In a December 16 letter to Senator Cory Booker, Nvidia's board said it saw no obvious successor and worried about the company without Jensen Huang, so it voted on November 22 to bring him back after his November 11 exit. Directors spoke with the US intelligence chief and the Treasury secretary in between; Nvidia says those talks were not about reinstating him. Booker called the reply incomplete and sent 17 more questions, due January 3."
+   },
+   "source": {
+    "zh": "Yahoo 財經（24/7 Wall St.）",
+    "en": "Yahoo Finance (24/7 Wall St.)"
+   },
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-nvidia-bring-back-210213059.html"
   },
   {
    "id": "20261221-wsj-southeast-asia-executives",
@@ -2920,6 +3080,26 @@
     "en": "EnterpriseAM"
    },
    "url": "https://enterpriseam.com/infrastructure/2026/12/16/omantel-leads-a-consortium-putting-more-than-usd-1-5-bn-into-a-150-mw-salalah-ai-data-center/"
+  },
+  {
+   "id": "20261215-jalapeno-vs-vera-rubin",
+   "date": "2026-12-15",
+   "added": "2027-01-02",
+   "category": "chips",
+   "nvidia": true,
+   "title": {
+    "zh": "測試：OpenAI 自研晶片單一情境下，每單位電力產出達 Nvidia Vera Rubin 的 17 倍",
+    "en": "Test shows OpenAI's chip up to 17 times as power-efficient as Nvidia's Vera Rubin in one scenario"
+   },
+   "summary": {
+    "zh": "研究機構 SemiAnalysis 測試，在一個 AI 代理工作情境、延遲約 4.4 秒的條件下，OpenAI 的 Jalapeño 每百萬瓦每秒產出 2,210 萬個 token，Nvidia Vera Rubin NVL72 為 129 萬個。這只是一個模型、一種精度、一個延遲點的結果，不代表整體差距；報導也沒有 OpenAI 或 Nvidia 的回應。",
+    "en": "In a SemiAnalysis test of an AI agent workload at about 4.4 seconds of latency, OpenAI's Jalapeño produced 22.1 million tokens per second per megawatt against 1.29 million for Nvidia's Vera Rubin NVL72. The result covers one model, one precision and one latency point, so it does not show the overall gap. The report carries no comment from OpenAI or Nvidia."
+   },
+   "source": {
+    "zh": "MLQ.ai（引述 SemiAnalysis）",
+    "en": "MLQ.ai (citing SemiAnalysis)"
+   },
+   "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/"
   },
   {
    "id": "20261215-strider-pla-procurement",
